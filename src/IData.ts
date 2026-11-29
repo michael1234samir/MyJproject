@@ -124,7 +124,7 @@ export interface UserComp {
   CompletedAt?: Date;
   score?: number;
   bonus?: number;
-  user?: Makhdoom[];
+  user?: Makhdoom;
   competition?: competition;
   competition_title?: string;
 }
