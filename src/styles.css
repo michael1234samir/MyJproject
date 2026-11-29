@@ -38,6 +38,11 @@ padding-top: 1vw;
     -webkit-touch-callout: none;
     -webkit-tap-highlight-color: transparent;
   }
+  .btn:active{
+    transform: scale(.94);
+    filter: brightness(1.2);
+    box-shadow: 0 0 1vw #ffffff;
+  }
   @keyframes fade-out{
     from{
       opacity: 1;
