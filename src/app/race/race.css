@@ -12,6 +12,18 @@
 .revise{
   animation: anim 1s both alternate;
 }
+.highlight{
+  transition: all .2s ease;
+}
+.btn{
+}
+.highlight,.highlight1,.highlight2{
+  transition: all 1s ease;
+  /* opacity: .3 !important; */
+  transform: scale(.96);
+  /* display: none !important; */
+}
+
 .questions{
   /* animation: anim2 1s both ; */
 }
@@ -421,25 +433,7 @@ gap: 1vw;
           align-items: center;
         }
       }
-.choice.selected{
-  background-color: #f3f6ff !important;
-  /* box-shadow: 0 .1vw .1vw -.2vw #0f2547; */
-  border: .1vw solid #0f2547;
-
-  >.number>.index{
-    background-color: #0f2547 !important;
-    color: #fff !important;
-  }
-   >.circle{
-    background-color: #05061b !important;
-    /* border:.01vw solid #fff !important; */
-    background: url('./screen2.png') no-repeat !important ;
-    width: 1vw;
-    height: 1vw;
-    background-position: 300%;
-    background-size: cover !important;
-   }
-}
+/*  */
 .contain2{
   
  display: flex;

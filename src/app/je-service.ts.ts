@@ -173,10 +173,10 @@ export class JeServiceTs {
       },
     });
   }
-  submit(competition_id: number, answers: any): Observable<any> {
+  submit(competition_id: number, seconds: Number, answers: any): Observable<any> {
     const token = localStorage.getItem('token');
     return this.http.post(
-      `https://churchcomp.runasp.net/api/MyUser/Complete/${competition_id}`,
+      `https://churchcomp.runasp.net/api/MyUser/Complete/${competition_id}/${seconds}`,
       answers,
       {
         headers: {

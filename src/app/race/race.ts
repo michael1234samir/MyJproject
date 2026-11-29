@@ -65,25 +65,15 @@ export class Race implements OnInit, AfterViewInit {
   @ViewChild('minutes') minutes!: ElementRef<HTMLSpanElement>;
   @ViewChild('minutes2') minutes2!: ElementRef<HTMLSpanElement>;
   bool4 = signal<boolean>(false);
+  sec2 = signal<Number>(0);
+  min2 = signal<Number>(0);
+  res = signal<Number>(0);
   ngAfterViewInit(): void {
-    var sec = Number(this.seconds.nativeElement.textContent);
-    var min = Number(this.minutes.nativeElement.textContent);
-
-    setInterval(() => {
-      if (sec > 0) {
-        sec--;
-        this.seconds.nativeElement.textContent = sec.toString().padStart(2, '0');
-      } else if (sec == 0 && min == 0) {
-        this.bool.set(true);
-      } else if (sec == 0) {
-        min--;
-        sec = 59;
-      }
-      this.minutes.nativeElement.textContent = min.toString().padStart(2, '0');
-    }, 1000);
     var sec2 = Number(this.seconds2.nativeElement.textContent);
     var min2 = Number(this.minutes2.nativeElement.textContent);
-
+    this.sec2.set(sec2);
+    this.min2.set(min2);
+    this.res.set(min2 * 60 + sec2);
     setInterval(() => {
       if (sec2 > 0) {
         sec2--;
@@ -101,11 +91,14 @@ export class Race implements OnInit, AfterViewInit {
   num = signal<number>(0);
   loading = signal<boolean>(false);
   selectedChoices: { [questionindex: number]: number } = {};
+  choicet = signal<number>(-1);
+  choiceb = signal<number>(-1);
   selectedchoice(questionidex: number, index: number) {
     if (this.selectedChoices[questionidex] === undefined) {
       this.num.update((num) => num + 1);
       console.log('num' + this.num());
     }
+    this.choicet.set(index);
     this.bgchoice = '#05061b';
     this.selectedChoices[questionidex] = index;
     console.log(questionidex);
@@ -156,6 +149,7 @@ export class Race implements OnInit, AfterViewInit {
     this.index.set(index);
     if (index <= this.questions().length) this.boolean.set(false);
     if (index >= 0) this.boolean1.set(false);
+    this.choicet.set(-1);
   }
   boolrevise = signal<boolean>(false);
   revise() {
@@ -170,13 +164,27 @@ export class Race implements OnInit, AfterViewInit {
     if (index >= 0) {
       this.boolean1.set(false);
     }
+
+    this.click1.set(true);
+    this.choicet.set(-1);
+    setTimeout(() => {
+      this.click1.set(false);
+    }, 100);
   }
+  click = signal<boolean>(false);
+  click1 = signal<boolean>(false);
+  click2 = signal<boolean>(false);
   before(index: number) {
     if (index >= 0) this.index.set(index);
     else this.boolean1.set(true);
     if (index <= this.questions().length) {
       this.boolean.set(false);
     }
+    this.click.set(true);
+    setTimeout(() => {
+      this.click.set(false);
+    }, 1000);
+    this.choicet.set(-1);
   }
   responsecount = signal<number>(0);
   ordered = signal<Makhdoom[]>([]);
@@ -197,7 +205,7 @@ export class Race implements OnInit, AfterViewInit {
         },
       });
       this.myservice
-        .submit(this.competition()?.competition_id! as number, this.answers)
+        .submit(this.competition()?.competition_id! as number, this.res(), this.answers)
         .pipe(
           finalize(() => {
             this.loading.set(false);
@@ -206,12 +214,16 @@ export class Race implements OnInit, AfterViewInit {
         .subscribe({
           next: (response) => {
             this.bool3.set(false);
+            this.click2.set(true);
             this.result.set(response);
             this.score = this.result().score!;
             this.correct.set(response.correct_answers ?? 1 / 3);
             setTimeout(() => {
               this.result2.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }, 100);
+            setTimeout(() => {
+              this.click2.set(false);
+            }, 1000);
             console.log(response);
             console.log(this.bool3());
           },
@@ -253,9 +265,7 @@ export class Race implements OnInit, AfterViewInit {
   //     ref: '«الْحِكْمَةُ تُنَادِي فِي الْخَارِجِ. فِي الشَّوَارِعِ تُعْطِي صَوْتَهَا. تَدْعُو فِي رُؤُوسِ الأَسْوَاقِ، فِي مَدَاخِلِ الأَبْوَابِ» (أم 1: 20-21',
   //   },
   // ]);
-  click() {
-    console.log(this.competition);
-  }
+
   objectEntries(obj: Choice) {
     return Object.entries(obj).map(([key, value]) => ({ key, value }));
   }

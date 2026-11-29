@@ -36,11 +36,11 @@
         <p>وقت المسابقة</p>
         <h1>
           <span #seconds2 class="seconds">
-            00
+            60
           </span>
           :
           <span #minutes2 class="minutes">
-            30
+            59
           </span>
         </h1>
       </div>
@@ -199,8 +199,10 @@
           <div class="body">
             <h3>{{ question.competition_Question??'' }}</h3>
             <div class="choices">
+              <div class="highlighted" [class.highlights]="choicet()==0" [class.highlights0]="choicet()==1"
+                [class.highlights1]="choicet()==2" [class.highlights2]="choicet()==3"></div>
               @for (choice of [question.choiceA,question.choiceB,question.choiceC,question.choiceD]; track $index) {
-              <div class="choice" (click)="selectedchoice(parentindex,$index)"
+          <div class="choice" (click)="selectedchoice(parentindex,$index)"
                 [class.selected]="selectedChoices[parentindex]===$index">
                 <div class="number">
                   <p class="index">
@@ -223,7 +225,7 @@
         <div class="content">
           @if(!this.boolean1()){
         
-          <div class="btn btn1" (click)="before($index-1)">
+          <div class="btn btn1" [class.highlight]="click()==true" (click)="before($index-1)">
             السؤال السابق
           </div>
           }
@@ -234,7 +236,7 @@
           <p class="green">اكتملت جميع الإجابات</p>
           }
           @else{
-          <div class="btn btn2" (click)="next($index+1)">
+          <div class="btn btn2" [class.highlight]="click1()==true" (click)="next($index+1)">
             السؤال التالي
           </div>
           }
@@ -243,7 +245,8 @@
         }
 
         <div class="btns">
-          <div class="btn btn2" (click)="submit()" [class.disable]="num()<this.questions().length">تأكيد وإرسال إجابات المسابقة
+          <div class="btn btn2" (click)="submit()" [class.highlight]="click2()==true"
+            [class.disable]="num()<this.questions().length">تأكيد وإرسال إجابات المسابقة
             ✨</div>
           <p>بالأنقر على هذا الزر، ستسجل النتيجة فوراً في ملفك الشخصي ولوحة الشرف الأسبوعية.</p>
         </div>
@@ -352,7 +355,7 @@
     <div class="btns">
       <div class="btn btn5">
         <p>لدرجة المكتسبة</p>
-        <h1>{{this.result().score}}/ 25</h1>
+        <h1>{{this.result().score}}/ 10</h1>
       </div>
       <div class="btn btn2">
         <p>الإجابات الصحيحة</p>
@@ -363,7 +366,7 @@
       </div>
       <div class="btn btn3">
         <p>نقاط مضافة</p>
-        <h1>+ {{this.result().score}}نقطة</h1>
+        <h1>+ {{this.result().score}} نقطة</h1>
       </div>
       
       </div>
