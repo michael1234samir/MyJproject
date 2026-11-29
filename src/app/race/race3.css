@@ -96,7 +96,7 @@ width: 100vw;
       border-radius: 1vw;
       padding: 0.6vw 0.6vw;
       font-size: 0.7vw;
-      transition: all .3s;
+      /* transition: all .3s; */
       transition:
         all 0.25s cubic-bezier(0.16, 1, 0.3, 1),
         all 0.2s ease;
@@ -198,7 +198,7 @@ width: 100vw;
           padding: 0.9vw 1vw;
           border-radius: 1vw;
           text-wrap: nowrap;
-          transition: all 0.2s ease;
+          transition: background-color 0.2s ease;
           display: flex;
           justify-content: space-between;
           align-items: center;
@@ -207,7 +207,7 @@ width: 100vw;
           /* font-size: 1.3vw; */
 cursor: pointer;
 font-size: 0.9vw;
-transition: all .2s ease !important;
+/* transition: all .2s ease !important; */
 color: #05061b ;
 
 > .number {
@@ -306,6 +306,7 @@ text-shadow: none;
    }
    >.green{
     width: fit-content;
+    font-size: 1vw;
     color: #00a06f;
    }
   }
@@ -356,7 +357,7 @@ text-shadow: none;
 .choice{
   background-color: #f3f6ff;
 
-  transition:  all .2s ease !important;
+  /* transition:  all .1s ease !important; */
   >.first>.number>.index{
 background-color: #05061b;
 color: #fff;

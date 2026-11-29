@@ -122,9 +122,15 @@ pointer-events:none;
     height: 2.5vw !important;
   
   }
+   .btn:active{
+    transform: scale(.94);
+    /* background-color: #00a0c0; */
+    filter: brightness(1.2);
+    box-shadow: 0 0 1vw #ffffff;
+  }
  .router{
   margin-top: 3vw !important;
-    width: 10vw !important;
+    /* width: 10vw !important; */
   }
 .nav {
   display: grid;

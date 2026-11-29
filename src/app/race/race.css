@@ -5,7 +5,7 @@
   --neutral-color: #f8fafc;
 }
 *{
-transition: all .2s ease !important;
+          transition: background-color 0.2s ease;
 
 }
 /* animation: anim 1s both ; */
@@ -316,6 +316,12 @@ height: 1.7vw;
 .disable{
   /* background-color: ; */
 }
+ .btn:active{
+  background-color: #0f0 !important;
+    transform: rotate(.94) !important;
+    filter: brightness(1.2);
+    box-shadow: 0 0 1vw #ffffff !important;
+  }
 .con2{
   padding-inline:1.6vw;
   width: 88vw !important;
@@ -417,7 +423,7 @@ gap: 1vw;
       }
 .choice.selected{
   background-color: #f3f6ff !important;
-  box-shadow: 0 .1vw .1vw -.2vw #0f2547;
+  /* box-shadow: 0 .1vw .1vw -.2vw #0f2547; */
   border: .1vw solid #0f2547;
 
   >.number>.index{
