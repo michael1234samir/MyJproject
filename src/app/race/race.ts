@@ -1,4 +1,11 @@
-import { competition, Makhdoom, AnswerDto, CompQuestion, UserComp } from './../../IData';
+import {
+  competition,
+  Makhdoom,
+  AnswerDto,
+  CompQuestion,
+  UserComp,
+  MakhdoomResponse,
+} from './../../IData';
 import {
   AfterViewInit,
   Component,
@@ -25,11 +32,12 @@ export class Race implements OnInit, AfterViewInit {
   @ViewChild('textcopy') copyElement!: ElementRef<HTMLElement>;
   @ViewChild('btn1') btn1!: ElementRef<HTMLElement>;
   @ViewChild('btn2') btn2!: ElementRef<HTMLElement>;
+  @ViewChild('result') result2!: ElementRef<HTMLElement>;
   competition = signal<competition | null>(null);
   /**
    *
    */
-  ordered_Makdhdooms = signal<Makhdoom[]>([]);
+  ordered_Makdhdooms = signal<UserComp[]>([]);
   questions = signal<CompQuestion[]>([]);
   level1 = signal<string | null>('المرحلة الأولى: اقرأ وافهم');
   level2 = signal<number>(0);
@@ -128,10 +136,12 @@ export class Race implements OnInit, AfterViewInit {
                   this.result.set(e);
                   console.log(this.result());
                 });
-              this.myservice.getorder().subscribe((e: any) => {
-                this.ordered_Makdhdooms.set(e);
-                console.log(e);
-              });
+              this.myservice
+                .getorderbytime(this.competition()?.competition_id)
+                .subscribe((e: any) => {
+                  this.ordered_Makdhdooms.set(e);
+                  console.log(e);
+                });
             }
           });
       },
@@ -168,6 +178,8 @@ export class Race implements OnInit, AfterViewInit {
       this.boolean.set(false);
     }
   }
+  responsecount = signal<number>(0);
+  ordered = signal<Makhdoom[]>([]);
   answers: AnswerDto[] = [];
   submit() {
     console.log(this.selectedChoices);
@@ -179,6 +191,11 @@ export class Race implements OnInit, AfterViewInit {
     this.loading.set(false);
 
     if (this.num() == this.questions().length) {
+      this.myservice.getallusers().subscribe({
+        next: (response) => {
+          this.responsecount.set(response.length);
+        },
+      });
       this.myservice
         .submit(this.competition()?.competition_id! as number, this.answers)
         .pipe(
@@ -192,7 +209,9 @@ export class Race implements OnInit, AfterViewInit {
             this.result.set(response);
             this.score = this.result().score!;
             this.correct.set(response.correct_answers ?? 1 / 3);
-            window.scrollTo({ top: window.outerHeight, behavior: 'smooth' });
+            setTimeout(() => {
+              this.result2.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 100);
             console.log(response);
             console.log(this.bool3());
           },
@@ -202,6 +221,12 @@ export class Race implements OnInit, AfterViewInit {
           },
         });
     }
+    this.myservice.getorderbytime(this.competition()?.competition_id).subscribe({
+      next: (response) => {
+        this.ordered.set(response);
+        console.log(this.ordered());
+      },
+    });
   }
   // Racers = signal<Question[]>([
   //   {

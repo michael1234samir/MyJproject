@@ -133,6 +133,14 @@ export class JeServiceTs {
       },
     });
   }
+  getorderbytime(id: any): Observable<any> {
+    const token = localStorage.getItem('token');
+    return this.http.get(`https://churchcomp.runasp.net/api/Competition/order-by-time/${id}`, {
+      headers: {
+        Authorization: `Bearer ${token}`,
+      },
+    });
+  }
   getsainttoday(): Observable<any> {
     const token = localStorage.getItem('token');
     return this.http.get(`https://churchcomp.runasp.net/api/Competition/getsaint`, {

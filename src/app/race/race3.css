@@ -1,13 +1,15 @@
 .right_column>.content {
           display: flex;
           gap: 0.9vw;
-          width: 92vw;
+          width: 91vw;
           /* border-radius: 1vw; */
           /* flex-direction: column; */
           /* height: 60%; */
-          justify-content: start;
+          justify-content: space-between;
           align-items:center;
           gap: .3vw;
+          /* border-radius: 1vw; */
+          /* padding-inline: 1vw; */
           /* gap: 20vw; */
     border-right:.6vw solid #8e4900 ;
 >.content{
@@ -172,12 +174,12 @@ width: 100vw;
 
       > .choices {
         display: grid;
-        grid-template-columns: 40vw 40vw;
+        grid-template-columns: 42vw 42vw;
         grid-template-rows: 4vw 4vw;
         flex-wrap: wrap;
         justify-content: center;
         align-items: center;
-        padding: 0.4vw 0.8vw;
+        padding: 0.4vw 0vw;
 
         gap: 4vw;
         column-gap: 2.5vw;

@@ -123,6 +123,7 @@ pointer-events:none;
   
   }
  .router{
+  margin-top: 3vw !important;
     width: 10vw !important;
   }
 .nav {
@@ -144,6 +145,7 @@ pointer-events:none;
   /* height:1vw; */
   gap: 1vw;
   border-radius: 1vw;
+  margin-bottom: 1vw;
     box-shadow: 0 .1vw .3vw .1vw rgba(0,0,0,.001);
 
   /* width: 100vw; */

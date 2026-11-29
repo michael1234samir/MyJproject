@@ -75,22 +75,22 @@
   <div class="columns">
     @if(this.bool3()==true){
     <div class="right_column">
-      <div class="content">
-        <div class="img"></div>
-        <div class="content">
-  
-          <h3>
-            توجيه روحي لدراسة المقطع
-  
-          </h3>
-          <p class="aya1">
-            اقرأ الآيات الثلاث التالية بتركيز، ثم أطلِع على التفسير المعاني المصاحب. بعد إتمام التأمل اضغط الزر بالأسفل
-            للانتقال
-            لأسئلة المسابقة التفاعلية.
-          </p>
-        </div>
-      </div>
       @if(submit12()==false){
+        <div class="content">
+          <!-- <div class="img"></div> -->
+          <div class="content">
+          
+            <h3>
+              توجيه روحي لدراسة المقطع
+          
+            </h3>
+            <p class="aya1">
+              اقرأ الآيات الثلاث التالية بتركيز، ثم أطلِع على التفسير المعاني المصاحب. بعد إتمام التأمل اضغط الزر بالأسفل
+              للانتقال
+              لأسئلة المسابقة التفاعلية.
+            </p>
+          </div>
+          </div>
       @for(verse of this.competition()?.verses;track $index){
   
       <div class="card1">
@@ -122,7 +122,7 @@
   
       }
       <div class="content">
-        <div class="img"></div>
+        <!-- <div class="img"></div> -->
         <div class="content">
   
           <h3>
@@ -138,7 +138,7 @@
       </div>
       }
       @if(submit12()==true){
-      <div class="con content">
+      <div class="con con2 content">
         @for(question of this.questions();track $index){
         <div class="number" (click)="set($index)">
           <!-- @if(($index) <= (this.index())){ -->
@@ -243,7 +243,7 @@
         }
 
         <div class="btns">
-          <div class="btn btn2" (click)="submit()" [class.disable]="num()<=this.questions().length">تأكيد وإرسال إجابات المسابقة
+          <div class="btn btn2" (click)="submit()" [class.disable]="num()<this.questions().length">تأكيد وإرسال إجابات المسابقة
             ✨</div>
           <p>بالأنقر على هذا الزر، ستسجل النتيجة فوراً في ملفك الشخصي ولوحة الشرف الأسبوعية.</p>
         </div>
@@ -318,36 +318,24 @@
       <div class="race">
         <div class="first">
           <p>أسرع المتسابقين اليوم</p>
-          <p>(24 مشترك)</p>
+          <p>({{this.responsecount()}} مشترك)</p>
         </div>
-        <div class="race1 first">
-          <div class="number">
-            <p class="index">1</p>
-            <p>بيشوي يوسف</p>
-          </div>
-          <p>(20/30 • 01:42)</p>
-        </div>
+        @for(makhdoom of this.ordered_Makdhdooms();track $index){
 
-        <div class="race1 first">
-          <div class="number">
-            <p class="index">1</p>
-            <p>بيشوي يوسف</p>
-          </div>
-          <p>(20/30 • 01:42)</p>
-        </div>
-        <div class="race1 first">
-          <div class="number">
-            <p class="index">1</p>
-            <p>بيشوي يوسف</p>
-          </div>
-          <p>(20/30 • 01:42)</p>
-        </div>
+          <div class="race1 first">
+            <div class="number">
+              <p class="index">1</p>
+              <p>{{makhdoom.user.full_Name}}</p>
+              </div>
+              <p>({{makhdoom.score}}/10 • 01:42)</p>
+              </div>
+        }
       </div>
     </div>
   </div>
   @if(!bool3()){
 
-  <div class="result">
+  <div class="result" #result>
     <div class="precen">
       <h1>100%</h1>
       <p>كامل الدرجة</p>

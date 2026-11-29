@@ -295,6 +295,8 @@ height: 1.7vw;
   align-items: center;
   gap: 1vw;
   padding-inline: 5vw;
+  /* padding-top: 3vw !important; */
+
   /* grid-template-columns: repeat(2,1fr); */
   /* grid-area: in ; */
   flex-direction: column;
@@ -314,10 +316,12 @@ height: 1.7vw;
 .disable{
   /* background-color: ; */
 }
-.con{
-  padding-right:1.6vw;
-  width: 91vw !important;
+.con2{
+  padding-inline:1.6vw;
+  width: 88vw !important;
   gap: .1vw;
+  height: 4vw !important;
+  border-right: 0 !important;
   >p{
     font-size: .9vw !important;
     font-weight: 800 !important;

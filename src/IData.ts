@@ -94,6 +94,8 @@ export interface book {
 export interface competition {
   competition_id?: Number;
   verse_for_memorization?: string;
+  verse_for_memorization_witness?: string;
+  verse_for_meditation_witness?: string;
   verse_for_meditation?: string;
   competition_title?: string;
   family?: string;
@@ -122,7 +124,7 @@ export interface UserComp {
   CompletedAt?: Date;
   score?: number;
   bonus?: number;
-  User?: MakhdoomResponse[];
+  user?: Makhdoom[];
   competition?: competition;
   competition_title?: string;
 }
