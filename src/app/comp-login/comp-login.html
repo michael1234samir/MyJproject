@@ -76,7 +76,18 @@
                 <p class="error">{{errormessage}}</p>
                 }
                 <div class="btns2">
-                    <div class="btn1" (click)="logins()">تسجيل الدخول إلى الحساب</div>
+                    <div class="btn1" (click)="logins()" [class.spinner]="this.loading2()==true">
+                        @if(this.loading2()==true){
+                        <div class="spin">
+                    
+                        </div>
+                        جاري تسجيل الدخول...
+                        }
+                        @else{
+                        تسجيل الدخول إلى الحساب
+                        }
+                    
+                    </div>
                     <div class="btn2">⚡ دخول تجريبي سريع (صفة مخدوم / زائر)</div>
                 </div>
         </div>
@@ -152,7 +163,19 @@
             </div>
             <div class="remember">نسيت كلمة المرور؟</div>
             <div class="btns2">
-                <button class="btn1" type="button" (click)="submit()">تسجيل الدخول إلى الحساب</button>
+                <button class="btn1" type="button" (click)="submit()" [class.spinner]="this.loading()==true">
+                    @if(this.loading()==true){
+                    <div class="spin">
+                
+                    </div>
+                    جاري تسجيل الدخول...
+                
+                    }
+                    @else{
+                    تسجيل الدخول إلى
+                    الحساب
+                    }
+                </button>
                 <div class="btn2">⚡ دخول تجريبي سريع (صفة مخدوم / زائر)</div>
             </div>
         </div>

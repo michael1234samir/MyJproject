@@ -11,6 +11,7 @@ import {
 import { Choice, Question } from '../../IData';
 import { JeServiceTs } from '../je-service.ts';
 import { Competitions } from '../competitions/competitions';
+import { finalize } from 'rxjs';
 
 @Component({
   standalone: true,
@@ -89,15 +90,17 @@ export class Race implements OnInit, AfterViewInit {
     }, 1000);
   }
   bgchoice = '';
+  num = signal<number>(0);
+  loading = signal<boolean>(false);
   selectedChoices: { [questionindex: number]: number } = {};
   selectedchoice(questionidex: number, index: number) {
+    if (this.selectedChoices[questionidex] === undefined) {
+      this.num.update((num) => num + 1);
+      console.log('num' + this.num());
+    }
     this.bgchoice = '#05061b';
     this.selectedChoices[questionidex] = index;
     console.log(questionidex);
-    console.log(index);
-    if (this.number() != 3) {
-      this.number.set(this.number() + 1);
-    }
   }
   public usercompetition = signal<UserComp>({});
   number = signal<number>(0);
@@ -172,21 +175,33 @@ export class Race implements OnInit, AfterViewInit {
       Question_Index: Number(questionindex),
       answer: answerindex,
     }));
-    console.log(this.answers);
-    this.myservice.submit(this.competition()?.competition_id! as number, this.answers).subscribe({
-      next: (response) => {
-        this.bool3.set(false);
-        this.result.set(response);
-        this.score = this.result().score!;
-        this.correct.set(response.correct_answers ?? 1 / 3);
+    console.log(this.num());
+    this.loading.set(false);
 
-        console.log(response);
-        console.log(this.bool3());
-      },
-      error: (err) => {
-        console.log(err);
-      },
-    });
+    if (this.num() == this.questions().length) {
+      this.myservice
+        .submit(this.competition()?.competition_id! as number, this.answers)
+        .pipe(
+          finalize(() => {
+            this.loading.set(false);
+          }),
+        )
+        .subscribe({
+          next: (response) => {
+            this.bool3.set(false);
+            this.result.set(response);
+            this.score = this.result().score!;
+            this.correct.set(response.correct_answers ?? 1 / 3);
+            window.scrollTo({ top: window.outerHeight, behavior: 'smooth' });
+            console.log(response);
+            console.log(this.bool3());
+          },
+          error: (err) => {
+            this.loading.set(false);
+            console.log(err);
+          },
+        });
+    }
   }
   // Racers = signal<Question[]>([
   //   {

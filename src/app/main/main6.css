@@ -240,7 +240,7 @@
     /* padding: 0 6vw; */
     display: flex;
     /* background-color: #; */
-    justify-content: center;
+    justify-content: start;
     align-items: center;
     gap: 1vw;
     /* grid-template-columns: repeat(2,1fr); */

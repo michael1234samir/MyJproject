@@ -11,6 +11,8 @@
     border-top: 0.4vw solid #8e4305;
     border-radius: 1vw;
     margin: 1vw;
+  box-shadow: 0 .1vw .3vw .1vw rgba(0,0,0,.001);
+
     background-color: #fff;
     width: 100% !important;
     flex-direction: column;
@@ -239,6 +241,8 @@
       /* 0 0.03vw 0.9vw 0vw rgba(0, 0, 0, 0.14), */
       /* 0 0.03vw 0.03vw 0vw rgba(0, 0, 0, 0.2); */
       flex-direction: column;
+  box-shadow: 0 .1vw .3vw .1vw rgba(0,0,0,.001);
+
       > .first {
         /* width: 37vw; */
         display: flex;

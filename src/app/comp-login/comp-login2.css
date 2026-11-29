@@ -136,7 +136,7 @@ input:hover {
 
 .btn1:hover,
 .btn2:hover {
-  background-color: #101524 !important;
+  /* background-color: #101524 !important; */
   transform: translateY(-0.1vw);
   color: #d6c479 !important;
 }
@@ -148,7 +148,7 @@ input:hover {
 .btns2>.btn1:hover{
   color: #021530 !important;
 /* color: #fed44e  !important; */
-        background: linear-gradient(to left, #eab308,#d97706) !important;
+        /* background: linear-gradient(to left, #eab308,#d97706) ; */
 
 }
 input:-webkit-autofill{

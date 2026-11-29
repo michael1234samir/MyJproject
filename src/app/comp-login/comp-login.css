@@ -297,7 +297,7 @@ border: 0.05vw solid rgba(245, 158, 11, 0.3) !important;
     > .btn2 {
       /* width: 20vw; */
       text-wrap: nowrap;
-      background-color: rgba(15, 23, 42, 0.65);
+      /* background-color: rgba(15, 23, 42, 0.65); */
       font-size: 2vw;
       color: #d9dee8;
       /* background-color: #060a1a; */
@@ -524,4 +524,32 @@ font-size: 1.6vw;
   text-align: start;
   color: #db3630;
   font-size: .78vw;
+}
+.spinner{
+  background: transparent !important;
+  background-color: #f7f9fb !important;
+  color: #07101e;
+}
+.spin{
+  width: 1.7vw;
+  height: 1.7vw;
+  animation:anim .5s linear both   infinite;
+  background-color: #fff;
+  border: .4vw solid #07101e;
+  border-width: .3vw .3vw 0vw 0;
+  /* border-right:#fff; */
+  border-radius: 50%;
+  margin-left: 1vw;
+  transition: all .2s;
+}
+@keyframes anim {
+  from{
+ transform: rotate(0deg);
+
+  }
+  to{ transform: rotate(360deg);
+
+
+
+  }
 }

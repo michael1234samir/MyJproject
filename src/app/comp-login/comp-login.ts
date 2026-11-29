@@ -14,6 +14,7 @@ import {
 import { FormsModule } from '@angular/forms';
 import { JeServiceTs } from '../je-service.ts';
 import { Makhdoom } from '../../IData.js';
+import { finalize, pipe } from 'rxjs';
 
 @Component({
   imports: [FormsModule, RouterOutlet],
@@ -95,29 +96,42 @@ export class CompLogin {
   }
   bool = signal(false);
   errormessage = '';
+  loading = signal<boolean>(false);
+  loading2 = signal<boolean>(false);
   logins() {
+    this.loading2.set(true);
+
     if (this.userlogin.phoneNumber && this.userlogin.password) {
-      this.myservice.login(this.userlogin).subscribe({
-        next: (response) => {
-          if (response && response.token) {
-            // localStorage.removeItem('token');
-            localStorage.setItem('token', response.token);
-            this.myservice.notifyloginSuccess();
-            this.router.navigate(['/main'], { replaceUrl: true });
-          } else {
-            console.log('No toke in api response');
-          }
-        },
-        error: (error) => {
-          this.bool.set(true);
-          if (error.status === 400 || error.status === 401) {
-            this.errormessage = 'رقم الهاتف او كلمه المرور غير صحيحه, يرجى المجاوله مره اخرى';
-          } else {
-            this.errormessage = 'حدث خطأ فى الاتصال بالخادم, يرجى المحاوله لاخقا';
-          }
-          console.log('حدث خطأ اثناء تسجيل الدخول', error);
-        },
-      });
+      this.myservice
+        .login(this.userlogin)
+        .pipe(
+          finalize(() => {
+            this.loading2.set(false);
+          }),
+        )
+        .subscribe({
+          next: (response) => {
+            if (response && response.token) {
+              // localStorage.removeItem('token');
+              localStorage.setItem('token', response.token);
+              this.myservice.notifyloginSuccess();
+              this.router.navigate(['/main'], { replaceUrl: true });
+            } else {
+              console.log('No toke in api response');
+            }
+          },
+          error: (error) => {
+            this.bool.set(true);
+            this.loading2.set(false);
+
+            if (error.status === 400 || error.status === 401) {
+              this.errormessage = 'رقم الهاتف او كلمه المرور غير صحيحه, يرجى المجاوله مره اخرى';
+            } else {
+              this.errormessage = 'حدث خطأ فى الاتصال بالخادم, يرجى المحاوله لاخقا';
+            }
+            console.log('حدث خطأ اثناء تسجيل الدخول', error);
+          },
+        });
     }
   }
   submit() {
@@ -132,23 +146,31 @@ export class CompLogin {
       this.user.address
     ) {
       console.log(this.user);
-      this.myservice.register(this.user).subscribe({
-        next: (response) => {
-          if (response && response.token) {
-            const boolean = true;
-            // localStorage.removeItem('token');
-            localStorage.setItem('token', response.token);
+      this.myservice
+        .register(this.user)
+        .pipe(
+          finalize(() => {
+            this.loading.set(false);
+          }),
+        )
+        .subscribe({
+          next: (response) => {
+            if (response && response.token) {
+              const boolean = true;
+              // localStorage.removeItem('token');
+              localStorage.setItem('token', response.token);
 
-            this.myservice.notifyloginSuccess();
-            this.router.navigate(['main']);
-          }
-        },
-        error: (err) => {
-          console.log(this.user);
-          console.error('حدث خطا اثناء انشاء الحساب', err.error?.errors);
-          console.error(err.error);
-        },
-      });
+              this.myservice.notifyloginSuccess();
+              this.router.navigate(['main']);
+            }
+          },
+          error: (err) => {
+            console.log(this.user);
+            this.loading.set(false);
+            console.error('حدث خطا اثناء انشاء الحساب', err.error?.errors);
+            console.error(err.error);
+          },
+        });
     }
   }
 }

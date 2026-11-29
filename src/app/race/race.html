@@ -150,7 +150,7 @@
           <!-- } -->
           @if(!($index+1 >= this.questions().length)) {
             <p>
-              —
+            
             </p>
           }
           </div>
@@ -242,9 +242,9 @@
         }
         }
 
-        <div class="btn btn2" (click)="submit()" [class.disable]="index()!=this.questions().length">تأكيد وإرسال إجابات المسابقة
-          ✨</div>
-        <div class="content">
+        <div class="btns">
+          <div class="btn btn2" (click)="submit()" [class.disable]="num()<=this.questions().length">تأكيد وإرسال إجابات المسابقة
+            ✨</div>
           <p>بالأنقر على هذا الزر، ستسجل النتيجة فوراً في ملفك الشخصي ولوحة الشرف الأسبوعية.</p>
         </div>
       </div>

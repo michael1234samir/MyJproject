@@ -60,6 +60,7 @@ export interface MakhdoomResponse {
   total_points: number;
   userCompetitions?: object[];
   user_id: number;
+  password: string;
 }
 
 export interface Register {

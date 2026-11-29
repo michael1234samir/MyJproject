@@ -12,6 +12,7 @@
   .left_column {
     background-color: transparent;
     display: flex;
+  box-shadow: 0 .1vw .3vw .1vw rgba(0,0,0,.001);
 
     /* grid-template-columns: 40vw 20vw 21vw; */
     background-color: transparent !important;
@@ -254,6 +255,7 @@
   .StartQuestion {
     background-color: #ffff;
     display: flex;
+  box-shadow: 0 .1vw .3vw .1vw rgba(0,0,0,.001);
 
     /* grid-template-columns: 40vw 20vw 21vw; */
 

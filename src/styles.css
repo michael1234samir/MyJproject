@@ -21,9 +21,10 @@ margin: 0;
 }
 app-root{
       /* overflow-x: hidden; */
-    width: 200vw;
+    width: 100vw !important;
     /* height: max-content; */
 padding-top: 1vw;
+/* overflow-x: hidden; */
     direction: rtl;
 
   }

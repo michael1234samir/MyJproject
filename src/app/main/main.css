@@ -267,6 +267,8 @@ li,
   padding: 2vw 0vw;
 margin-right: 3vw;
   margin-top: 1vw;
+  box-shadow: 0 .1vw .3vw .1vw rgba(0,0,0,.001);
+
   background-color: #ffffff;
   /* margin-bottom: 10vw; */
   /* padding-right: 1vw; */

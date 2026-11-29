@@ -571,6 +571,7 @@
                     <input type="text" placeholder="حث بالاسم، رقم الهاتف، أو المرحلة...">
                 </div>
             </div>
+            
             <table>
                 <thead>
                     <tr>
@@ -594,8 +595,11 @@
                             آخر مشاركة
                         </th>
                         <th>
-                            إجراءات الخادم
+                        كلمه السر
                         </th>
+                        <!-- <th>
+                            إجراءات الخادم
+                        </th> -->
 
 
                     </tr>
@@ -615,10 +619,11 @@
                             <td class="daily-series">{{ person.completed_competitions }} / 30</td>
                             <td [ngClass]="['points',$index==0?'points1':'']">{{ person.total_points }}</td>
                             <td>{{person.lastCompetitionDate}}</td>
-                            <td>
+                    <td>{{person.password}}</td>
+                    <!-- <td>
                                 <img src="https://img.icons8.com/?size=100&id=DCUh9XJvXLYQ&format=png&color=000000" alt="" />
                                 <img src="https://img.icons8.com/?size=100&id=67884&format=png&color=000000" alt="" />
-                            </td>
+                            </td> -->
                         </tr>
                         }
                     </tbody>

@@ -233,9 +233,9 @@ background-color: #d7e2ff;
   }
 
   tr:hover {
-    transform: translateY(-0.1vw);
+    /* transform: translateY(-0.1vw); */
     opacity: 1;
-    background-color: #f5f6f7;
+    background-color: #f5f6f7 !important;
   }
 }
 .points{

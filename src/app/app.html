@@ -142,7 +142,10 @@
 <!-- * * * * * * * * * * End of Placeholder  * * * * * * * * * * * * -->
 <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 <!-- <app-roll-of-honor></app-roll-of-honor> -->
-<router-outlet (activate)="onActivate($event)"> </router-outlet>
+<div class="router">
+
+  <router-outlet (activate)="onActivate($event)"> </router-outlet>
+</div>
 <div class="footer">
   <div class="content">
     <h3>
