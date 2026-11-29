@@ -34,6 +34,10 @@ padding-top: 1vw;
   ::view-transition-new(root){
     animation: fade-in .5s ease forwards;
   }
+  html,body,*{
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+  }
   @keyframes fade-out{
     from{
       opacity: 1;
