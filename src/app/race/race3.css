@@ -326,7 +326,7 @@ position: relative;
        inset 0 0vw 0.1vw 0vw rgba(0, 0, 0, 0.2),
        inset  0 0vw 0.1vw 0.1vw rgba(0, 0, 0, 0.14),
       inset  0 0vw 0vw 0 rgba(0, 0, 0, 0.2); */
-          background-color: #f2f4f6;
+          background-color: #f2f4f6d0;
           width: 40vw;
           height: 3vw;
           position: absolute;
