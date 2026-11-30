@@ -1,0 +1,154 @@
+.form {
+  width: 80%;
+  /* padding: 2vw 0vw; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 0.1rem;
+  margin-top: 3rem;
+  /* gap: 1.7vw; */
+  /* height: 20vw; */
+  /* overflow-y: scroll; */
+  /* gap: 1vw; */
+  > .input,
+  .passwords > .input {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    /* height: 10vw; */
+    /* gap: 1vw; */
+    /* margin: 1.2vw 0 0.3vw 0; */
+    /* height: 13vw; */
+    flex-direction: column;
+    /* height: 9vw; */
+    margin-bottom: 0.6rem;
+    max-width: 35rem;
+    width: 100% !important;
+    > p,
+    .passwords > .input > p {
+      display: inline-block;
+      color: rgb(193, 200, 218, 0.9) !important;
+      /* font-size: 2.9vw !important; */
+      line-height: 2.3;
+      max-width: 35rem;
+
+      /* padding-right: 6vw; */
+      align-self: flex-start;
+      font-weight: 600 !important;
+      color: #fef08a;
+      /* width: auto; */
+      font-size: 0.95rem;
+      /* height: 4vw; */
+      /* wipasswdth: 60vw; */
+      margin: 0 !important;
+      margin-right: 0.6rem !important;
+      margin-bottom: 0.4rem !important;
+      /* height: 1vw !important; */
+    }
+    > input,
+    .passwords > .input > input {
+      width: 100%;
+      /* padding: 1.8vw 0.3vw 1.8vw 1vw; */
+      /* padding-inline: 1vw; */
+      /* min-height: 4vw !important; */
+      display: flex;
+      direction: ltr;
+      outline: none;
+      justify-content: start;
+      font-weight: normal;
+      background-color: #1b1b1c;
+      color: #c7cfdb;
+      border: none !important;
+      border: 0.07rem solid #293144 !important;
+      border-radius: 2rem;
+      color: #caced9 !important;
+      box-sizing: border-box;
+      transition: all 0s ease !important;
+      height: 1rem;
+      padding: 1.17rem 0.4rem;
+      /* line-height: 10vw; */
+      /* border-bottom-width: 0.3vw !important; */
+      font-size: 1rem !important;
+      /* padding-inline-end: 2.2vw; */
+      /* line-height: 1.4; */
+      font-weight: 600 !important;
+      padding-right: 1.3rem;
+      direction: rtl;
+    }
+    > input::placeholder {
+      /* color:  #94a3b8; */
+      /* text-align: start; */
+      /* font-weight: 400; */
+      font-size: 0.875rem;
+      color: #81858c;
+      /* display: flex; */
+      /* justify-self: center; */
+    }
+  }
+  .remember {
+    /* padding-inline: 4vw; */
+    align-self: flex-end;
+    justify-self: flex-end;
+    color: #f59e0b;
+    font-size: 0.8rem;
+    margin-top: 3rem;
+    font-weight: 500;
+  }
+  > .btns2 {
+    width: 100% !important;
+    /* height: 14vw; */
+    display: flex;
+    margin-top: 3rem;
+    /* flex-wrap: wrap; */
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center !important;
+    /* background: #000; */
+    margin-top: 2rem;
+    transition: all 1s ease !important;
+    gap: 1.3rem;
+    > .btn1 {
+      width: 100% !important;
+      height: 2.8rem;
+      border: none;
+      border-radius: 1rem;
+      align-items: center;
+      transition: all 0.3s ease;
+      /* width: 5vw; */
+      text-wrap: nowrap;
+      /* padding: 2vw 10vw; */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bolder;
+      /* padding: 0vw 2.3vw; */
+      font-size: 0.68rem;
+      color: #190a00;
+      font-weight: 900;
+      margin-top: 0.4rem;
+      box-shadow: 0 0vw 1.3rem 0.001rem #f59e0b;
+      background: linear-gradient(to right, #eab308, #d97706);
+    }
+    > .btn2 {
+      display: flex;
+      justify-content: center;
+      border-radius: 0.5rem;
+      align-items: center;
+      /* width: 5vw; */
+      text-wrap: nowrap;
+      /* padding: 0vw 2.3vw; */
+      height: 0.6rem;
+      padding: 0.2rem 1rem !important;
+      width: 100% !important;
+      /* height: 5vw; */
+      font-weight: bolder;
+      background-color: rgba(15, 23, 42, 0.4);
+      color: #cccb9d;
+
+      font-size: 0.24rem;
+      border-radius: 0.6rem;
+      border: 0.01rem dashed rgba(245, 158, 11, 0.3);
+    }
+  }
+}

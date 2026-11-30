@@ -126,7 +126,7 @@ input[type='datetime'] {
 input:focus {
   border: none;
   /* box-shadow: 0 .3vw 1vw -1vw #fed44e !important; */
-  outline: .3vw solid #fed44e !important;
+  outline: .05rem solid #fed44e !important;
 }
 
 .login > .btns > .btn1 {
@@ -136,13 +136,13 @@ input:focus {
 }
 input:hover {
   background-color: #0e1526 !important;
-  border: .1vw solid #64748b;
+  border: .1rem solid #64748b;
 }
 
 .btn1:hover,
 .btn2:hover {
   /* background-color: #101524 !important; */
-  transform: translateY(-0.1vw);
+  transform: translateY(-0.1rem);
   color: #d6c479 !important;
 }
 
@@ -157,7 +157,7 @@ input:hover {
 
 }
 input:-webkit-autofill{
-  -webkit-box-shadow:0 0 0px 1000px #05061b inset !important;
+  -webkit-box-shadow:0 0 0px 10rem #05061b inset !important;
   -webkit-text-fill-color: #fff !important;
   color: #fff !important;
   transition: background-color 5000s ease-in-out 0s;

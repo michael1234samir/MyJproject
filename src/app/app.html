@@ -98,7 +98,7 @@
   }
   </style>
 
-@if(login){
+@if(login()||user()){
   <!-- <div class="circle" [class.light]="boolean()==true" [style.left.px]="mousex()" [style.top.px]="mousey()">
     
     </div> -->
@@ -119,13 +119,13 @@
       <li [class.selected]="competition()==true" (click)="goToCompetitionPage()">لوحه الخادم والاداره</li>
     </ul>
     <ul class="churchDetialsUl">
-      <li>{{Tokens?.daily_series||0}} ايام متتاليه</li>
-      <li>{{Tokens?.total_points||0}} نقطه</li>
+      <li>{{Tokens()?.daily_series||0}} ايام متتاليه</li>
+      <li>{{Tokens()?.total_points||0}} نقطه</li>
       <li>
         <div class="logo">
           <div class="content">
-    <h3>{{Tokens?.Name||'jesus'}}</h3>
-    <p>{{Tokens?.Family||'jesus'}}</p>
+    <h3>{{Tokens()?.Name||'jesus'}}</h3>
+    <p>{{Tokens()?.Family||'jesus'}}</p>
           </div>
           <div class="img" (click)="logout()">
           </div>

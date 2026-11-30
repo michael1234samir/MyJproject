@@ -92,6 +92,7 @@ export class Race implements OnInit, AfterViewInit {
   loading = signal<boolean>(false);
   selectedChoices: { [questionindex: number]: number } = {};
   choicet = signal<number>(-1);
+  rate = signal<Number>(0);
   choiceb = signal<number>(-1);
   selectedchoice(questionidex: number, index: number) {
     if (this.selectedChoices[questionidex] === undefined) {
@@ -128,6 +129,7 @@ export class Race implements OnInit, AfterViewInit {
                 .subscribe((e: any) => {
                   this.result.set(e);
                   console.log(this.result());
+                  this.rate.set(((this.result().score ?? 0) / 10) * 100);
                 });
               this.myservice
                 .getorderbytime(this.competition()?.competition_id)
@@ -142,6 +144,7 @@ export class Race implements OnInit, AfterViewInit {
     console.log(this.bool4());
 
     console.log(this.bool4());
+    console.log(this.result());
   }
   score: number = 0;
   index = signal<number>(0);
@@ -218,6 +221,7 @@ export class Race implements OnInit, AfterViewInit {
             this.result.set(response);
             this.score = this.result().score!;
             this.correct.set(response.correct_answers ?? 1 / 3);
+            console.log(this.rate());
             setTimeout(() => {
               this.result2.nativeElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }, 100);

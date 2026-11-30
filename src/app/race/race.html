@@ -321,7 +321,7 @@
       <div class="race">
         <div class="first">
           <p>أسرع المتسابقين اليوم</p>
-          <p>({{this.responsecount()}} مشترك)</p>
+          <p>({{this.ordered_Makdhdooms().length}} مشترك)</p>
         </div>
         @for(makhdoom of this.ordered_Makdhdooms();track $index){
 
@@ -340,7 +340,7 @@
 
   <div class="result" #result>
     <div class="precen">
-      <h1>100%</h1>
+      <h1>{{this.rate()}}%</h1>
       <p>كامل الدرجة</p>
     </div>
     <div class="rect">علامة كاملة ومستوى فائق!</div>

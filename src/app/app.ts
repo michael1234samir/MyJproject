@@ -17,9 +17,11 @@ import { JeServiceTs } from './je-service.ts';
 import { Makhdoom } from '../IData';
 import { Comps } from './comps/comps';
 import { filter } from 'rxjs';
+import { FormsModule } from '@angular/forms';
+import { CommonModule } from '@angular/common';
 
 @Component({
-  imports: [RouterOutlet, RollOfHonor, CompLogin, Comps],
+  imports: [RouterOutlet, RollOfHonor, CompLogin, Comps, FormsModule, CommonModule],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
@@ -27,7 +29,7 @@ import { filter } from 'rxjs';
 /**
  *
  */
-export class App {
+export class App implements OnInit {
   private router = inject(Router);
   race = signal<boolean>(false);
   page = signal<boolean>(false);
@@ -43,6 +45,9 @@ export class App {
     this.router.events.pipe(filter((event) => event instanceof NavigationEnd)).subscribe(() => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
+  }
+  ngOninit(): any {
+    console.log('the');
   }
   mousex = signal<number>(0);
   mousey = signal<number>(0);
@@ -127,19 +132,25 @@ export class App {
     this.competition.set(false);
   }
   @Input() token?: Makhdoom | null;
-  Tokens: Makhdoom | null = {};
-  LoginMakhdoom: any;
+  Tokens = signal<Makhdoom | null>({});
+  LoginMakhdoom = signal<any>(null);
   // token: any;
-  login: boolean = false;
+  login = signal<boolean>(false);
+  user = signal<boolean>(false);
   ngOnInit() {
+    this.myservice.getuser().subscribe({
+      next: (res) => {
+        this.user.set(true);
+      },
+    });
     this.myservice.isllogedIn$.subscribe((isloggedIn) => {
-      this.login = isloggedIn;
+      this.login.set(isloggedIn);
       if (isloggedIn) {
         this.token = this.myservice.GetDecodedToken();
-        this.Tokens = this.token;
+        this.Tokens.set(this.token);
       } else {
         this.token = null;
-        this.Tokens = null;
+        this.Tokens.set(null);
       }
     });
     this.token = this.myservice.GetDecodedToken();
