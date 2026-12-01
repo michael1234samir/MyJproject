@@ -65,11 +65,11 @@
       color: #caced9 !important;
       box-sizing: border-box;
       transition: all 0s ease !important;
-      height: 1rem;
-      padding: 1.17rem 0.4rem;
+      /* height: 1rem; */
+      padding: .875rem 1.25rem;
       /* line-height: 10vw; */
       /* border-bottom-width: 0.3vw !important; */
-      font-size: 1rem !important;
+      font-size: .9rem !important;
       /* padding-inline-end: 2.2vw; */
       /* line-height: 1.4; */
       font-weight: 600 !important;

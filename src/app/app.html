@@ -116,7 +116,9 @@
       <li (click)="compsfun()" [class.selected]="comps()==true">مسابقاتى</li>
       <li (click)="gotosaints()" [class.selected]="saintab()==true">سيره قديس اليوم</li>
       <li [class.selected]="page()==true" (click)="goToPage()">لوحه الشرف والترتيب</li>
+    @if(this.admincheck()== true){
       <li [class.selected]="competition()==true" (click)="goToCompetitionPage()">لوحه الخادم والاداره</li>
+    }
     </ul>
     <ul class="churchDetialsUl">
       <li>{{Tokens()?.daily_series||0}} ايام متتاليه</li>

@@ -137,10 +137,15 @@ export class App implements OnInit {
   // token: any;
   login = signal<boolean>(false);
   user = signal<boolean>(false);
+  admincheck = signal<boolean>(true);
   ngOnInit() {
     this.myservice.getuser().subscribe({
       next: (res) => {
+        if (res.roles == 'admin') {
+          this.admincheck.set(true);
+        }
         this.user.set(true);
+        this.router.navigate(['race']);
       },
     });
     this.myservice.isllogedIn$.subscribe((isloggedIn) => {

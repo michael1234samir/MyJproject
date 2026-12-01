@@ -48,7 +48,7 @@ export class Race implements OnInit, AfterViewInit {
     this.level1.set(event1.textContent);
     // console.log(this.level1()?.includes('المرحلة الأولى: اقرأ وافهم'));
   }
-  submit12 = signal<boolean>(false);
+  submit12 = signal<boolean>(true);
   submit1() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     this.submit12.set(true);
@@ -116,6 +116,10 @@ export class Race implements OnInit, AfterViewInit {
       next: (response) => {
         this.competition.set(response);
         this.questions.set(response?.questions ?? []);
+        this.myservice.getorderbytime(this.competition()?.competition_id).subscribe((e: any) => {
+          this.ordered_Makdhdooms.set(e);
+          console.log(e);
+        });
         console.log(this.competition());
         this.myservice
           .Iscomplete(this.competition()?.competition_id! as number)
@@ -131,16 +135,11 @@ export class Race implements OnInit, AfterViewInit {
                   console.log(this.result());
                   this.rate.set(((this.result().score ?? 0) / 10) * 100);
                 });
-              this.myservice
-                .getorderbytime(this.competition()?.competition_id)
-                .subscribe((e: any) => {
-                  this.ordered_Makdhdooms.set(e);
-                  console.log(e);
-                });
             }
           });
       },
     });
+
     console.log(this.bool4());
 
     console.log(this.bool4());

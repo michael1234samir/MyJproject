@@ -60,10 +60,10 @@
         (click)="login()">
                 تسجيل الدخول
             </div>
-            <div class="btn2" [style.background]="bgcolor2" [style.color]="color2" [style.border-color]="border_color2"
+            <!-- <div class="btn2" [style.background]="bgcolor2" [style.color]="color2" [style.border-color]="border_color2"
                 (click)="register()">
                 إنشاء حساب
-            </div>
+            </div> -->
         </div>
         @if (boolean1) {
         <div class="form">
@@ -96,7 +96,7 @@
                 </div>
         </div>
         } @else {
-        <div class="form">
+        <!-- <div class="form">
             <div class="input">
             <p> رقم التلفون</p>
             <input [(ngModel)]="user.phoneNumber" type="text" placeholder="رقم التلفون" />
@@ -182,7 +182,7 @@
                 </button>
                 <div class="btn2">⚡ دخول تجريبي سريع (صفة مخدوم / زائر)</div>
             </div>
-        </div>
+        </div> -->
         }
         <div class="other">
             <p>أو من خلال</p>

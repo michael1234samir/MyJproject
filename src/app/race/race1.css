@@ -210,15 +210,22 @@ width: 93vw;
     }
   }
 }
+
 .right_column>.card1{
+  width: 97%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
   background-color: #ffffff;
   >.first{
     display: flex;
-    height: 10%;
-    width: 89.3vw;
-    margin-right: 2vw;
-margin-top: 1.3vw;
+    /* height: 10%; */
+    width:100%;
+    margin-right: 0rem !important;
+margin-top: 1rem;
     >.number{
+      width: 20.4%;
       display: flex;
 gap: .6vw;
 justify-content: center;
@@ -227,25 +234,30 @@ align-items: center;
         background-color: #05061b;
         color: #fff;
         /* padding: .3vw; */
-        height: 2vw;
-        width: 2vw;
+        /* height: 2vw; */
+        /* width: 20%; */
+        padding: .2rem;
         color: white !important;
         justify-content: center;
         align-items: center;
         border-radius: 50%;
+        font-size: 1rem;
       }
       >h3{
-        font-size: 1.4vw;
+        font-size: 1.9rem;
+        text-wrap: wrap;
         color: #1f3454 !important;
         font-weight: bolder;
         font-weight: 800;
-        font-size: 1.5vw !important;
+        /* width: 100 !important; */
+        font-size: 1.7rem !important;
       }
       
     }
       >p{
         color: #8e4305;
-        width: 8vw;
+        width:fit-content;
+        font-size: 1rem;
         background-color: #fff1e7 !important;
         background-color: #fff1e7;
       }
@@ -254,21 +266,21 @@ align-items: center;
     display: flex;
     justify-content: start;
     align-items: center;
-    margin-bottom: 1.3vw !important;
+    margin-bottom: .8rem !important;
     background-color: #f2f4f6;
     color: #14294a;
-    font-size: 1.3vw;
+    font-size: 1.5rem;
     font-weight: 500 !important;
-    width: 87vw;
-    margin-right: 2vw;
-
+    width: 93%;
+    margin-right: 2.4rem;
+padding: 2.5rem 1rem;
     /* letter-spacing: .01vw; */
-    padding-right: 2vw;
-    border-radius: 1vw;
+    padding-right: 2.5rem;
+    border-radius: 1rem;
       line-height: 1.1;
-
-    border-right: .5vw solid #8e4305;
-    height: 6vw !important;
+text-wrap: wrap;
+    border-right: .5rem solid #8e4305;
+    height: auto !important;
   }
   >.explanation{
     display: flex;
@@ -277,16 +289,19 @@ align-items: center;
     align-items: start;
     gap: 0vw !important;
     text-wrap: wrap;
-    height: 5vw;
-    padding-block: 1vw 1.3vw;
-    width: 87.3vw;
-    margin-right: 2vw;
-    border-radius: 1vw;
-    padding-right: 2vw;
+    /* height: 5vw; */
+     width: 93%;
+    margin-right: 2.4rem;
+padding: 2.5rem 1rem;
+    /* letter-spacing: .01vw; */
+    padding-right: 2.5rem;
+    border-radius: 1rem;
+      line-height: 1.1;
+text-wrap: wrap;
     background-color: #e5e9e8;
     >h3{
       color: #08a273;
-      font-size: 1vw;
+      font-size: 1.3rem;
       line-height: 1.1;
       font-weight: 400;
       margin: 0 !important;
@@ -295,11 +310,11 @@ align-items: center;
     >p{
       margin: 0 !important;
       font-weight: 400;
-      line-height: 1.1;
-      line-height: 1.8vw;
+      line-height: auto !important;
+      /* line-height: 1.8vw; */
 width: 99%;
 
-      font-size: 1.1vw !important;
+      font-size: 1.3rem !important;
       color: #05061b;
     }
    display: flex;
@@ -312,8 +327,9 @@ width: 99%;
       
   }
   >.first2{
-    margin-top: 1vw;
-    margin-right: 3vw;
+    width: 93%;
+    margin-top: 1rem;
+    margin-right: 3rem;
     >p{
       background-color: #fff !important;
     }
