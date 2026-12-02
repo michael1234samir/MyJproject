@@ -145,7 +145,7 @@ export class App implements OnInit {
           this.admincheck.set(true);
         }
         this.user.set(true);
-        this.router.navigate(['race']);
+        this.router.navigate(['main']);
       },
     });
     this.myservice.isllogedIn$.subscribe((isloggedIn) => {
