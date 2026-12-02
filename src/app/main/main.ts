@@ -9,7 +9,7 @@ import { Router } from '@angular/router';
 @Component({
   imports: [],
   selector: 'app-main',
-  styleUrl: './main.css',
+  styleUrl: './main4.css',
   templateUrl: './main.html',
 })
 export class Main {

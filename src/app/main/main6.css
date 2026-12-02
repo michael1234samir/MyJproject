@@ -1,4 +1,4 @@
-@media (min-width: 1000px) {
+/* @media (min-width: 1000px) { */
   :root {
     --primary-color: #0f2547;
     --secondary-color: #d97706;
@@ -75,25 +75,26 @@
     /* justify-self: end; */
     /* align-self: end; */
     display: flex;
-    width: 29vw;
-    font-size: 1.3vw;
-    height: 7vw;
-    padding-right: 1vw;
-    gap: 1vw;
+    width: 29%;
+    font-size: 1.3rem;
+    height: fit-content;
+    flex-wrap:wrap;
+    padding-right: 1rem;
+    gap: 1rem;
     background-color: #f2f4f6;
     justify-content: center;
     align-items: end;
     > .btn {
       background-color: #ffffff !important;
-      width: 6vw;
+      width: 6%;
       /* box-shadow:
         0 0.1vw 0.3vw -0.2vw rgba(0, 0, 0, 0.2),
         0 0.1vw 0.1vw 0.1vw rgba(0, 0, 0, 0.14),
         0 0.3vw 0.1vw 0 rgba(0, 0, 0, 0.2); */
       /* height: 1vw; */
       /* padding: 0.1vw 2vw; */
-      padding: 0.4vw;
-      border-radius: 1vw;
+      padding: 0.4rem;
+      border-radius: 1rem;
       text-wrap: nowrap;
       transition: all 0.3s cubic-bezier(1, 0, 0, 1);
       display: flex;
@@ -103,15 +104,15 @@
       /* height: 1.3vw !important; */
       /* padding: 2vw; */
       /* font-size: 1.3vw; */
-      height: 5vw;
-      font-size: 0.9vw;
+      height: auto;
+      font-size: 0.9rem;
       color: #05061b !important;
       > p {
         color: #0f152e;
-        font-size: 0.9vw;
+        font-size: 0.9rem;
       }
       > h3 {
-        font-size: 1.3vw;
+        font-size: 1.3rem;
         color: #05061b;
         box-shadow:
           0 0.1vw 0.3vw -0.2vw rgba(0, 0, 0, 0.2),
@@ -168,30 +169,31 @@
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    font-size: 0.7vw;
+    font-size: 0.7rem;
 
     /* position: absolute; */
     > p {
       color: var(--secondary-color);
-      width: 4vw;
+      width: 4%;
       text-wrap: nowrap;
-      font-size: 0.9vw;
+      font-size: 0.9rem;
 
       color: #8e4900;
     }
     > p:nth-child(2) {
       background-color: #f4ede5;
-      border-radius: 2vw;
-      padding: 0.4vw;
-      font-size: 0.8vw;
+      border-radius: 2rem;
+      padding: 0.4rem;
+      font-size: 0.8rem;
       display: flex;
+      width: fit-content;
       justify-content: center;
       align-items: center;
     }
   }
   .btn1 {
-    font-size: 0.9vw;
-    height: 1.7vw;
+    font-size: 0.9rem;
+    height: auto;
     /* padding: 1vw; */
     color: var(--primary-color);
     display: flex;
@@ -215,26 +217,28 @@
   .btn2 {
     /* padding: 0.3vw 2vw 0.4vw 1vw; */
     position: relative;
-    font-size: 1vw;
+    font-size: 1rem;
     display: flex;
     /* padding: 1vw; */
-    height: 1.7vw;
+    height: auto;
     /* padding: .7vw; */
 
     /* height: 0; */
     justify-content: space-between;
-    width: 10vw;
+    width: 10%;
     background-color: #0b1a32 !important;
     color: #a6b9e0 !important;
     > p {
       color: white;
-      padding-inline: 1vw;
+      padding-inline: 1rem;
     }
     /* background-image: url('./assets/Screens//screen_4.png') no-repeat; */
     background-size: contain;
     background-position: center;
   }
-
+*{
+  text-wrap:wrap;
+}
   .container {
     width: 100%;
     /* padding: 0 6vw; */
@@ -251,6 +255,7 @@
   }
 
   .contain1 {
+    flex-wrap:wrap;
     box-shadow:
       0.4vw 0vw 0vw 0vw #fe932c,
       /* 0 0.08vw .8vw 0vw rgb(5, 6, 27,.14), */ 0 0.02vw 0vw 0 rgb(5, 6, 27, 0.2);
@@ -262,12 +267,12 @@
     display: flex;
     grid-template-columns: 50vw 30vw;
     /* flex-direction:column; */
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     width: 90%;
     /* width: 100vw; */
-    height: auto;
-    gap: 10rem;
+    height: auto !important;
+    gap: 1rem;
     padding: 3rem 2rem;
 
     margin-top: 1vw;
@@ -383,18 +388,20 @@
       /* justify-self: end; */
       /* align-self: end; */
       display: flex;
-      width: 19%;
+      width: auto;
+      padding-left:1rem;
       font-size: 1.3rem;
-      height: auto;
+      height: auto !important;
+      flex-wrap: wrap !important;
       border-radius: 2.3rem;
-      margin-right: 7rem;
+      /* margin-right: 7rem; */
       gap: 1rem;
       background-color: #f2f4f6;
       justify-content: center;
       align-items: center;
       > .btn {
         background-color: #f2f4f6 !important;
-        width: 17%;
+        width: auto;
         /* height: 1vw; */
         /* padding: 0.1vw 2vw; */
         padding: 0.8rem 2rem;
@@ -405,13 +412,14 @@
         /* border-radius: 2vw; */
 
         border-radius: 1rem;
-        text-wrap: nowrap;
+        text-wrap: wrap;
         transition: all 0.3s cubic-bezier(1, 0, 0, 1);
         display: flex;
         /* flex-direction: column; */
         justify-content: center;
         align-items: center;
         flex-direction: row;
+        height: auto !important;
         /* height: 1.3vw !important; */
         /* padding: 2vw; */
         /* font-size: 1.3vw; */
@@ -517,7 +525,7 @@
       display: flex;
       /* padding: 1vw; */
       /* height: 1.7vw; */
-      /* padding: .7vw; */
+      /* paddfing: .7vw; */
 
       /* height: 0; */
       /* justify-content: space-between; */
@@ -566,8 +574,9 @@
         box-shadow: 0 0.08vw 0.1vw 0vw rgba(0, 0, 0, 0.1);
         /* 0 0.03vw 0.9vw 0vw rgba(0, 0, 0, 0.14), */
         /* 0 0.03vw 0.03vw 0vw rgba(0, 0, 0, 0.2); */
-        width: 17% !important;
+        width: auto !important;
         height: auto;
+        min-width:13rem;
         border-radius: 1.3rem;
         padding: 1rem 2.5rem;
         background-color: #ffffff;
@@ -580,9 +589,14 @@
           align-items: start;
           flex-direction: column;
           > .first {
-            width: 90%;
+            width: 100%;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 2rem;
             height: auto;
             > .number {
+              width:50%;
+              height:auto;
               > p {
                 width: 2.7rem;
                 height: 2.7rem;
@@ -593,10 +607,11 @@
               }
             }
             > p {
-              padding: 0.4rem;
+              padding: 0.4rem .7rem;
               color: #fff4ed;
-              width: 30%;
+              width: fit-content;
               font-size: 0.8rem;
+height: auto;
               font-weight: 500;
             }
             > .BgBrown {
@@ -626,7 +641,7 @@
             display: flex;
             gap: 0.9rem;
             > h1 {
-              font-size: 1.9rem !important;
+              font-size: 1.85rem !important;
               color: #0f2143;
               margin: 0;
               font-weight: 3000;
@@ -635,7 +650,7 @@
               }
             }
             > p {
-              font-size: 0.7vw;
+              font-size: 0.8rem;
               margin: 0;
               font-weight: 400;
               color: #0f2143;
@@ -652,4 +667,4 @@
     align-items: start;
     /* width: 90vw; */
   }
-}
+/* } */
