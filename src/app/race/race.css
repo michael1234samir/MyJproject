@@ -55,6 +55,25 @@ span {
 .selectedtext{
   color: #05061b !important;
 }
+.choice.selected{
+  background-color: #f3f6ff !important;
+  /* box-shadow: 0 .1vw .1vw -.2vw #0f2547; */
+  border: .1rem solid #0f2547;
+
+  >.number>.index{
+    background-color: #0f2547 !important;
+    color: #fff !important;
+  }
+   >.circle{
+    background-color: #05061b !important;
+    /* border:.01vw solid #fff !important; */
+    background: url('./screen2.png') no-repeat !important ;
+    padding: 1rem;
+    background-position: 300%;
+    background-size: cover !important;
+   }
+}
+/*  */
 .questions .btn:hover {
   color:white !important;
   background-color: #00102b !important;
@@ -126,7 +145,7 @@ li,
     /* justify-self: end; */
     /* align-self: end; */
     display: flex;
-    width: 4% !important;
+    /* width: 4% !important; */
     font-size: .3rem;
     /* height: 7vw; */
     padding-right: .1rem;
@@ -234,22 +253,28 @@ li,
   /* position: absolute; */
   > p {
     color: var(--secondary-color);
-    width: 4vw;
+    width: fit-content;
     text-wrap: nowrap;
-    font-size: 0.9vw;
+    font-size: 1rem;
 background-color: transparent !important;
     color: #8e4900;
+    margin: 0;
   }
   > p:nth-child(2) {
     cursor: pointer;
     background-color: #f4ede5;
-    border-radius: 2vw;
-    padding: 0.4vw;
-    font-size: 0.8vw;
+    border-radius: 2rem;
+    padding: 0.4rem;
+    font-size: .9rem;
+    margin: 0;
+
     display: flex;
     justify-content: center;
     align-items: center;
   }
+}
+.left_column{
+  margin-bottom:0 !important
 }
 .btn1 {
       font-size: .9vw;
@@ -338,10 +363,10 @@ background-color: transparent !important;
     box-shadow: 0 0 1vw #ffffff !important;
   }
 .con2{
-  padding-inline:1.6vw;
-  width: 88vw !important;
-  gap: .1vw;
-  height: 4vw !important;
+  /* padding-inline:1.6vw; */
+  /* width: 88vw !important; */
+  /* gap: .1vw; */
+  /* height: 4vw !important; */
   border-right: 0 !important;
   >p{
     font-size: .9vw !important;
@@ -352,39 +377,41 @@ background-color: transparent !important;
             background-color: #fff1e7 !important;
             color: #2f1500 !important;
             width: fit-content !important;
-border-radius: 1vw;
-font-size: 1.1vw;
+/* border-radius: 1vw; */
+/* font-size: 1.1vw; */
 
 font-weight: 700;
-            padding: 1.4vw 1.1vw;
+            /* padding: 1.4vw 1.1vw; */
           }
 }
 .revise{
   background-color: #f2f4f6;
-  border: .3vw solid #904d00;
-  width: 90vw;
+  border: .3rem solid #904d00;
+  width: 90% !important;
   height: fit-content;
-  padding: 1vw;
-  border-radius: 1vw;
-
+  padding: 1rem;
+  border-radius: 1rem;
+max-width: 100rem;
   >.content{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: start;
-    gap: 1vw;
-    padding: 1vw;
-    >h1{
-      font-size: 1.7vw;
+    gap: 1rem;
+    padding: 1rem;
+    width: 100% !important;
+    >h3{
+      font-size: 1.7rem;
       font-weight: 800;
 margin: 0;
     }
     >.cards{
       display: flex;
       justify-content: start;
-      gap: 1vw;
+      gap: 1rem;
       align-items: center;
-      width: 90vw;
+      width: 100% !important;
+      max-width: 100rem;
       flex-wrap: wrap;
       >.card{
         display: flex;
@@ -393,25 +420,32 @@ margin: 0;
         justify-content: start;
         align-items: start;
         /* width: 30%; */
-        border-radius: 1vw;
+        border-radius: 1rem;
         height:fit-content;
-        gap: .4vw;
-        padding:1.3vw 1.1vw 2vw ;
+        gap: .4rem;
+      width: 130% !important;
+
+        padding:1.3rem 1.1rem 2rem ;
         background-color: #fff;
         >h6{
-font-size: 1vw;
+font-size: 1.1rem;
 margin: 0;
+text-wrap: wrap;
 font-weight: 500;
         }
        >div{
 display: flex;
 justify-content: space-between;
 align-items: start;
-gap: 1vw;
+gap: .9rem;
          >p{
+          text-wrap: wrap;
            width: fit-content;
-           font-size: .91vw;
+           font-size: .99rem;
            margin: 0;
+          }
+          >span{
+            font-size: 1rem;
           }
         }
       }
@@ -422,25 +456,42 @@ gap: 1vw;
         display: flex;
         justify-content: center;
         align-items: center;
-        gap: 1vw;
+        gap: 1.2rem;
         > .index {
-          width: 2vw;
+          width: 2rem;
           padding: 0;
-          height: 2vw;
+          height: 2rem;
           background-color: #e2e4e6;
           border-radius: 50%;
           color: #00102b;
           display: flex;
-          font-size: 0.5vw;
+          font-size: 0.5rem;
           justify-content: center;
           align-items: center;
         }
       }
-      @media (max-width:600px) {
+       @media (max-width:1000px) {
       *{
-        flex-direction: column;
+        /* flex-direction: column; */
         text-wrap: wrap;
       }
+.race1,.btns{
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.race1{
+  justify-content: start !important;
+}
+}
+      @media (max-width:600px) {
+      *{
+        /* flex-direction: column; */
+        text-wrap: wrap;
+      }
+.race1,.btns{
+  flex-direction: column;
+}
         .btns{
           align-self: self-start;
           flex-direction: column;
@@ -449,6 +500,17 @@ gap: 1vw;
         .btnText{
 margin-top: 1rem;
 margin-right: 1.3rem;
+        }
+        .con{
+          justify-content: center;
+          align-items: center;
+          flex-direction: column;
+        >.btn{
+          width: 70% !important;
+          justify-content: center;
+          align-items: center;
+          display: flex;
+        }
         }
       }
 /*  */
@@ -462,7 +524,7 @@ margin-right: 1.3rem;
  /* height: 4vw; */
  width: 100% !important;
      /* width: 28vw; */
-    justify-self: end !important;
+    /* justify-self: end !important; */
  grid-area: 'myArea3';
  /* padding: 1vw; */
  >.row{
@@ -541,7 +603,7 @@ margin-top: 1.7rem;
   }
 }
 .right_column{
-  width: 100%;
+  /* width: 100%; */
 }
 .right_column>.content {
   align-self: center !important;
@@ -557,8 +619,9 @@ margin-top: 1.7rem;
   background-color: #ffffff;
   padding-block: 1%;
   margin-bottom: 3%;
-  padding: 1.8rem 1% !important;
-  padding-left: 7rem !important;
+  width: 96% !important;
+  padding: .9rem !important;
+  /* padding-left: 7rem !important; */
   >.content{
     padding-right: 2.3%;
     display: flex;
@@ -589,8 +652,8 @@ flex-direction: column;
 justify-content: center;
 align-items: center;
 /* width: 100vw !important; */
-width: 100%;
-max-width: 100%;
+width: 90%;
+/* max-width: 100%; */
 }
 
 

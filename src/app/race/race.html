@@ -141,6 +141,8 @@
       }
       @if(submit12()==true){
       <div class="con con2 content">
+      <div class="first">
+
         @for(question of this.questions();track $index){
         <div class="number" (click)="set($index)">
           <!-- @if(($index) <= (this.index())){ -->
@@ -159,6 +161,7 @@
           
           }
         <p>السؤال {{this.index()+1}} من {{this.questions().length}}</p>
+</div>
         <div class="btn" (click)="revise()">
           📖 مراجعة الآيات والشرح
         </div>
@@ -238,7 +241,7 @@
           <p class="green">اكتملت جميع الإجابات</p>
           }
           @else{
-          <div class="btn btn2" [class.highlight]="click1()==true" (click)="next($index+1)">
+          <div class="btn btn1 btn2" [class.highlight]="click1()==true" (click)="next($index+1)">
             السؤال التالي
           </div>
           }

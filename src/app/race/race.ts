@@ -48,7 +48,7 @@ export class Race implements OnInit, AfterViewInit {
     this.level1.set(event1.textContent);
     // console.log(this.level1()?.includes('المرحلة الأولى: اقرأ وافهم'));
   }
-  submit12 = signal<boolean>(true);
+  submit12 = signal<boolean>(false);
   submit1() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
     this.submit12.set(true);
