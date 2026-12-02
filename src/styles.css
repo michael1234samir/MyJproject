@@ -1,13 +1,16 @@
 /* You can add global styles to this file, and also import other style files */
- html{
-    /* min-height: 100dvh; */
-    /* padding: 0; */
-    /* margin: 0; */
+html{
+  /* min-height: 100dvh; */
+  /* padding: 0; */
+  /* margin: 0; */
     /* max-width: 100vw; */
     direction: rtl;
-
+    
+    font-size: 9px;
   }
-body{
+  *{
+  }
+  body{
     /* width: 80vw; */
     direction: rtl;
 margin: 0;
@@ -27,7 +30,6 @@ app-root{
 padding-top: 1vw;
 /* overflow-x: hidden; */
     direction: rtl;
-
   }
   ::view-transition-old(root){
     animation: fade-out .3s ease forwards;
