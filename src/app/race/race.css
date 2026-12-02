@@ -478,6 +478,9 @@ gap: .9rem;
 .race1,.btns{
   align-items: center;
   justify-content: center;
+}
+.race1{
+
   flex-direction: column;
 }
 .race1{
@@ -489,7 +492,7 @@ gap: .9rem;
         /* flex-direction: column; */
         text-wrap: wrap;
       }
-.race1,.btns{
+.race1{
   flex-direction: column;
 }
         .btns{

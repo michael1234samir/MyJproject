@@ -294,10 +294,10 @@ width: 100%;
   box-shadow: 0 0rem .3rem .001rem #0f2547 ,0 0vw .1rem -.3rem #0f2547;
 
   align-items: center;
-  width: 100% !important;
+  width: 92% !important;
   /* width: 100vw; */
   /* height: 20vw; */
-  gap: 4rem !important;
+  gap: 1rem !important;
   padding:5rem 0rem 3rem 2rem !important;
   margin-top: .6rem;
   margin-bottom: .8rem !important;
