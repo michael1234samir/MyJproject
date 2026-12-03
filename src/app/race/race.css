@@ -492,12 +492,16 @@ gap: .9rem;
         /* flex-direction: column; */
         text-wrap: wrap;
       }
+  .btnText{
+  align-self: flex-start;
+  
+  }
 .race1{
   flex-direction: column;
 }
         .btns{
           align-self: self-start;
-          flex-direction: column;
+          /* flex-direction: column; */
         margin-top: 0;
         }
         .btnText{
@@ -507,7 +511,7 @@ margin-right: 1.3rem;
         .con{
           justify-content: center;
           align-items: center;
-          flex-direction: column;
+          /* flex-direction: column; */
         >.btn{
           width: 70% !important;
           justify-content: center;
@@ -559,10 +563,10 @@ font-size: 1.1rem;
   >.btnText{
     display: flex;
 width:fit-content;
-height: 10%;
-align-self: flex-start;
+/* height: 10%; */
 justify-self: flex-start;
 font-size: 1.1rem;
+
   }
  }
  >.con{
@@ -583,7 +587,7 @@ width: 70%;
     /* width: 80vw; */
   /* height: 10vw; */
   background-color: #e6e8ea;
-margin-top: 1.7rem;
+margin-top: .7rem;
   /* justify-content: center; */
   flex-direction: column;
   width:92% !important;
