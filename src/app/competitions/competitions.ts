@@ -3,6 +3,7 @@ import {
   Component,
   ElementRef,
   HostListener,
+  inject,
   NgModule,
   OnInit,
   signal,
@@ -20,6 +21,7 @@ import {
 } from '../../IData';
 import { JeServiceTs } from '../je-service.ts';
 import { FormsModule } from '@angular/forms';
+import { Router } from '@angular/router';
 
 @Component({
   imports: [CommonModule, FormsModule],
@@ -32,6 +34,7 @@ export class Competitions implements OnInit {
   /**
    *
    */
+  private router = inject(Router);
   constructor(private myservice: JeServiceTs) {}
   books = signal<Book[]>([
     {
@@ -793,7 +796,10 @@ export class Competitions implements OnInit {
   }
   @ViewChild('myaudio') audioclick!: ElementRef<HTMLAudioElement>;
   // @HostListener('document:click', ['$event'])
-  click() {
+  click(number: number) {
+    if (number == 1) {
+      this.router.navigate(['race']);
+    }
     // const target = event.target as HTMLElement;
     // if (target.closest('.btn')) {
     this.audioclick.nativeElement.currentTime = 0;
