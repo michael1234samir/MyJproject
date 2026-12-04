@@ -1,3 +1,4 @@
+import { competition } from './../IData';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { inject, Injectable, Service } from '@angular/core';
 import { jwtDecode, JwtPayload } from 'jwt-decode';
@@ -117,6 +118,17 @@ export class JeServiceTs {
       },
     });
   }
+  closecomp(competition_id: any, number: any): Observable<any> {
+    const token = localStorage.getItem('token');
+    return this.http.get(
+      `https://churchcomp.runasp.net/api/closecomp/${competition_id}/${number}`,
+      {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      },
+    );
+  }
   updateCometition(id: any, comp: object): Observable<any> {
     const token = localStorage.getItem('token');
     return this.http.put(`https://churchcomp.runasp.net/api/Competition/update/${id}`, comp, {
@@ -173,6 +185,7 @@ export class JeServiceTs {
       },
     });
   }
+
   submit(competition_id: number, seconds: Number, answers: any): Observable<any> {
     const token = localStorage.getItem('token');
     return this.http.post(

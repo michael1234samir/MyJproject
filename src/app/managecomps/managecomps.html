@@ -108,16 +108,17 @@
         </div>
     </div> -->
     <div class="comps">
-        <div class="comp">
-            <div class="date">
-                <p class="green">
-                    الجمعة
+        @for(comp of this.comps();track $index){
+            <div class="comp">
+                <div class="date">
+                    <p class="green">
+                        الجمعة
                 </p>
                 <h3>
-                    28
+                {{comp.Opened__At?.getDay}}
                 </h3>
                 <p>
-                    نوفمبر
+                {{comp.Opened__At?.getMonth}}
                 </p>
             </div>
             <div class="content">
@@ -126,7 +127,7 @@
                         اليوم الحاضر
                     </p>
                     <p>
-                        مسابقة #142
+                        مسابقة #{{$index+1}}
                     </p>
                     <div class="green">
                         مفتوحة لاستقبال الإجابات
@@ -134,18 +135,18 @@
                 </div>
                 <div class="row">
                     <h3>
-                        سفر الأمثال — الإصحاح الأول
+                    {{comp.competition_title}}
                     </h3>
                     <p>
-                        (بدء الحكمة مخافة الرب)
+                        {{comp.verse_for_memorization}}
                     </p>
                 </div>
                 <div class="row">
                     <p>
-                        3 أسئلة اختيار من متعدد.
+                    {{comp.questions?.length}} أسئلة اختيار من متعدد.
                     </p>
                     <p>
-                        جائزة: 30 نقطة.
+                        جائزة: 10 نقطة.
                     </p>
                     <p>
                         86 مخدوماً قاموا بالحل.
@@ -153,13 +154,14 @@
                 </div>
                 <div class="row">
                     <p>
-                        تم النشر تلقائياً الساعة 04:00 م بتوقيت القاهرة، وتغلق عند منتصف الليل (11:59 م).
+                        تم النشر تلقائياً الساعة {{comp.Opened__At?.getTime}} م بتوقيت القاهرة، وتغلق عند منتصف الليل (11:59 م).
                     </p>
                 </div>
             </div>
             <div class="btns">
                 <div class="btn btn1">
                     إتاحة المخدومين
+                    <div class="switch"></div>
                 </div>
                 <div class="btn btn2">
                     معاينة
@@ -169,5 +171,6 @@
                 </div>
             </div>
         </div>
+    }
     </div>
 </div>
