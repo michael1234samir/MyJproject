@@ -2,10 +2,10 @@
   /* width: 100vw; */
   /* padding: 0 6vw; */
   display: flex;
-  height: fit-content;
+  height: 100vh;
   padding-top: 2vw;
   /* background-color: #; */
-  justify-content: start;
+  justify-content: center;
   align-items: center;
   /* gap: 1vw; */
   /* grid-template-columns: repeat(2,1fr); */

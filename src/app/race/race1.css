@@ -10,22 +10,24 @@
   align-items: center;
   /* height: 50vw; */
   /* gap: .1vw; */
-  width: 100%;
-  max-width: 100rem !important;
+  width: 130%;
+    padding: 0em 6em;
+/* background-color: transparent !important; */
+  max-width: 100em !important;
   > .card1 {
     display: flex;
     /* grid-template-columns: 4vw 4vw 4vw 4vw; */
     /* height: 30vw; */
     background-color: #fff;
-    margin: 1vw;
-    border-radius: 1vw;
-    border-top: 0.3vw solid color-mix(in oklab, #8e4305 70%, #d97706 30%);
-    justify-content: space-between;
+    margin: 1em;
+    border-radius: 1em;
+    border-top: 0.3em solid color-mix(in oklab, #8e4305 70%, #d97706 30%);
+    justify-content: center;
     align-items: center;
     flex-direction: column;
     /* list-style: none; */
     /* width: 20vw; */
-    padding: 1vw;
+    padding: 1em 2em;
     
     box-shadow:
       0 0.02vw 0vw 0vw rgb(5, 6, 27, 0.14),
@@ -33,14 +35,14 @@
 
     /* gap: 1vw; */
     /* padding: 3vw; */
-    width: 90%;
-    max-width: 100rem;
+    width: 97%;
+    max-width: 100em;
     > .first {
       width: 98%;
-      /* height: 2rem; */
+      /* height: 2em; */
       /* border-radius: 1vw; */
-      padding: 0.7rem 0.6rem;
-      font-size: 1.56rem;
+      padding: 0.7em 0.6em;
+      font-size: 1.56em;
 
       transition: all 1s;
       transition:
@@ -51,7 +53,7 @@
       justify-content: space-between;
       align-content: center;
       .p{
-        font-size: 1rem;
+        font-size: 1em;
       }
     }
     > .first:nth-child(1) > p:nth-child(1) {
@@ -59,27 +61,27 @@
       color: #8e4900;
     }
     > .verse {
-      font-size: 1.3rem;
+      font-size: 1.3em;
       /* background-color: #f2f4f6; */
-      width: 99%;
-      max-width: 100rem;
+      width: 94%;
+      max-width: 100em;
       
       height: fit-content;
-      /* line-height: 2.3rem; */
+      /* line-height: 2.3em; */
       text-wrap: wrap;
-      padding: 1rem 1rem;
+      padding: 1em 1em;
     }
     >.say,.supervise{
       width: 98%;
       /* margin-right: 2vw; */
-      font-size: 1rem;
-      height: 3rem;
+      font-size: 1em;
+      height: 3em;
       display: flex;
       align-self: flex-end;
-      border-radius: 1rem;
-      padding-right: 2rem;
+      border-radius: 1em;
+      padding-right: 2em;
       align-items: center;
-      /* line-height: 2.3rem; */
+      /* line-height: 2.3em; */
       text-wrap: wrap;
       background-color: #f2f4f6;
     }
@@ -91,7 +93,7 @@
  width: 100%;
   max-width: 100%;
   height: auto;
-  margin-top: 1rem;
+  margin-top: 1em;
   /* border-radius: 1vw; */
   box-shadow: 0 .01vw .01vw .03vw #eee;
   display: flex;
@@ -101,19 +103,23 @@
   padding-block: 1%;
   margin-bottom: 3%;
   width: 96% !important;
-  padding: .9rem !important;
-  /* padding-left: 7rem !important; */
+  padding: .9em !important;
+  /* padding-left: 7em !important; */
   .content{
-    padding-right: 2.3%;
+    background-color: #fff;
+    /* padding-right: 2.3%; */
     display: flex;
-    width: 93%;
-    max-width: 100rem;
+    width: 94% !important;
+    max-width: 100em;
+    border-radius: 1em;
 flex-direction: column;
 /* align-self: flex-start !important; */
-gap: .7rem;
-height: auto;
+gap: .7em;
+    padding: 1em 2em !important;
+
+height: fit-content;
 > h3 {
-      font-size: 1.56rem;
+      font-size: 1.56em;
       margin: 0 !important;
       color: #05061b;
 text-wrap: wrap;
@@ -122,14 +128,20 @@ text-wrap: wrap;
     > .aya {
       margin: 0 !important;
 text-wrap: wrap;
-      font-size: 1.1rem;
-      width: 92% !important;
+      font-size: 1.1em;
+      width: 99% !important;
+       height: fit-content !important;
+      display: flex;
+      align-self: flex-end;
+      border-radius: 1em;
+      padding-right: 2em;
     }
     > p {
-      font-size: 0.7rem;
-      font-size: 1.2rem;
+      font-size: 0.7em;
+      font-size: 1.2em;
       width: 86%;
       text-wrap: wrap;
+      height: fit-content;
       /* height: 10vw; */
       color: rgb(5, 6, 27, 0.6);
       margin: 0;
@@ -137,17 +149,18 @@ text-wrap: wrap;
 
     > .aya {
       display: flex;
-      margin-top: 1rem;
+      margin-top: 1em;
       /* justify-content: start; */
       align-items: center;
       color: #05061b;
       background-color: #f2f4f6;
-      font-size: 1rem;
-      border-radius: 0.5vw;
+      font-size: 1em;
+      border-radius: 0.5em;
       /* height: 7vw; */
-      padding: 1vw;
+      padding: 1em;
       padding-left: 0;
       width: 86%;
+      height: fit-content;
       /* font-weight: 900 !important; */
       color: #05061b;
       color: rgb(5, 6, 27, 0.8);
@@ -157,27 +170,30 @@ text-wrap: wrap;
     
 
   > .race {
+    margin-top: 2em !important;
     display: flex;
+  box-shadow: 0 .01vw .01vw .03vw #eee;
+    
     justify-content: center;
     align-items: center;
     flex-direction: column;
     /* gap: 1vw; */
-    padding: 1.3rem 0vw 1.3rem 0vw !important;
-    width: 91%;
-    border-radius: 1rem;
+    padding: 1.3em 0vw 1.3em 0vw !important;
+    width: 99%;
+    border-radius: 1em;
     background-color: #fff;
-    gap: .4rem !important;
+    gap: .4em !important;
     /* height: 17vw; */
-      max-width: 100rem;
+      max-width: 100em;
 
     margin: 0 !important;
-    margin: 1.3rem !important;
+    margin: 1.3em !important;
     .first {
       display: flex;
       width: 96%;
 
       > p:nth-child(1) {
-        font-size: 1.3rem;
+        font-size: 1.3em;
         font-weight: 900;
         color: #05061b;
       }
@@ -186,44 +202,47 @@ text-wrap: wrap;
       display: flex;
       justify-content: space-between;
       align-items: start;
-      width: 97%;
-      max-width: 100rem;
-
+      width: 100%;
+      max-width: 100em;
+flex-wrap: nowrap;
       /* width: fit-content; */
       height: fit-content;
       /* height: 4vw; */
-      padding-inline: 2rem !important;
+      padding-inline: 2em !important;
       > .number {
         display: flex;
-        justify-content: space-between;
+        justify-content: start;
         align-items: center;
         /* width: 5vw; */
-        gap: 0.7rem;
+        gap: 0.7em;
         width: fit-content;
         > .index {
           /* width: 3vw; */
           padding: 0;
-          padding: 1.1rem;
+          padding: 1.5em;
           box-shadow: none;
           /* height: 2.6vw; */
           background-color: #e6e8ea;
           border-radius: 50%;
           color: #05061b;
           display: flex;
+          width: fit-content;
+          height: 0;
           justify-content: center;
           align-items: center;
         }
         > p {
           width: fit-content;
           font-weight: 700;
-          font-size: 1rem;
+          font-size: 1em;
           text-wrap: nowrap;
         }
       }
       > p {
-        font-size: 1.1rem;
-        width: 4rem;
-        padding-left: 2rem;
+        font-size: 1.1em;
+        width:fit-content;
+        height: 3.8em;
+        padding-left: 2em;
         font-weight: 500;
         color: #10b981;
         background-color: transparent;
@@ -231,12 +250,16 @@ text-wrap: wrap;
     }
   }
 }
-
+.right_column{
+  gap: 1em;
+}
 .right_column>.card1{
-  width: 100%;
-  padding-inline: 2rem;
+  width: 91%;
+  padding-inline: 2em;
   display: flex;
-  border-radius: 1rem;
+  box-shadow: 0 0em .3em .001em #0f2547 ,0 0vw .1em -.3em #0f2547;
+
+  border-radius: 1em;
   justify-content: center;
   align-items: center;
   flex-direction: column;
@@ -245,8 +268,8 @@ text-wrap: wrap;
     display: flex;
     /* height: 10%; */
     width:100%;
-    margin-right: 0rem !important;
-margin-top: 1rem;
+    margin-right: 0em !important;
+margin-top: 1em;
     >.number{
       width: 30.4%;
       display: flex;
@@ -259,28 +282,28 @@ align-items: center;
         /* padding: .3vw; */
         /* height: 2vw; */
         /* width: 20%; */
-        padding: .2rem;
+        padding: .2em;
         color: white !important;
         justify-content: center;
         align-items: center;
         border-radius: 50%;
-        font-size: 1rem;
+        font-size: 1em;
       }
       >h3{
-        font-size: 1.9rem;
+        font-size: 1.9em;
         text-wrap: wrap;
         color: #1f3454 !important;
         font-weight: bolder;
         font-weight: 800;
         /* width: 100 !important; */
-        font-size: 1.7rem !important;
+        font-size: 1.7em !important;
       }
       
     }
       >p{
         color: #8e4305;
         width:fit-content;
-        font-size: 1rem;
+        font-size: 1em;
         background-color: #fff1e7 !important;
         background-color: #fff1e7;
       }
@@ -289,20 +312,20 @@ align-items: center;
     display: flex;
     justify-content: start;
     align-items: center;
-    margin-bottom: .8rem !important;
+    margin-bottom: .8em !important;
     background-color: #f2f4f6;
     color: #14294a;
-    font-size: 1.5rem;
+    font-size: 1.5em;
     font-weight: 500 !important;
-    width: 93%;
-    margin-right: 2.4rem;
-padding: 2.5rem 1rem;
+    width: 91% !important;
+    /* margin-right: 2.4em; */
+padding: 2.3em 1em;
     /* letter-spacing: .01vw; */
-    padding-right: 2.5rem;
-    border-radius: 1rem;
-      line-height: 1.1;
+    padding-right: 1.6em;
+    border-radius: 1em;
+      /* line-height: 1.1; */
 text-wrap: wrap;
-    border-right: .5rem solid #8e4305;
+    border-right: .5em solid #8e4305;
     height: auto !important;
   }
   >.explanation{
@@ -314,17 +337,17 @@ text-wrap: wrap;
     text-wrap: wrap;
     /* height: 5vw; */
      width: 93%;
-    margin-right: 2.4rem;
-padding: 2.5rem 1rem;
+    /* margin-right: 2.4em; */
+padding: 2.5em 1em;
     /* letter-spacing: .01vw; */
-    padding-right: 2.5rem;
-    border-radius: 1rem;
-      line-height: 1.1;
+    padding-right: 2.5em;
+    border-radius: 1em;
+      /* line-height: 1.1; */
 text-wrap: wrap;
     background-color: #e5e9e8;
     >h3{
       color: #08a273;
-      font-size: 1.3rem;
+      font-size: 1.3em;
       line-height: 1.1;
       font-weight: 400;
       margin: 0 !important;
@@ -337,7 +360,7 @@ text-wrap: wrap;
       /* line-height: 1.8vw; */
 width: 99%;
 
-      font-size: 1.3rem !important;
+      font-size: 1.3em !important;
       color: #05061b;
     }
    display: flex;
@@ -351,8 +374,9 @@ width: 99%;
   }
   >.first2{
     width: 93%;
-    margin-top: 1rem;
-    margin-right: 3rem;
+    margin-top: 1em;
+    margin-right: 3em;
+    margin-bottom: 1em;
     >p{
       background-color: #fff !important;
     }

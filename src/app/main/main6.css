@@ -76,11 +76,11 @@
     /* align-self: end; */
     display: flex;
     width: 29%;
-    font-size: 1.3rem;
+    font-size: 1.3em;
     height: fit-content;
     flex-wrap:wrap;
-    padding-right: 1rem;
-    gap: 1rem;
+    padding-right: 1em;
+    gap: 1em;
     background-color: #f2f4f6;
     justify-content: center;
     align-items: end;
@@ -93,8 +93,8 @@
         0 0.3vw 0.1vw 0 rgba(0, 0, 0, 0.2); */
       /* height: 1vw; */
       /* padding: 0.1vw 2vw; */
-      padding: 0.4rem;
-      border-radius: 1rem;
+      padding: 0.4em;
+      border-radius: 1em;
       text-wrap: nowrap;
       transition: all 0.3s cubic-bezier(1, 0, 0, 1);
       display: flex;
@@ -105,14 +105,14 @@
       /* padding: 2vw; */
       /* font-size: 1.3vw; */
       height: auto;
-      font-size: 0.9rem;
+      font-size: 0.9em;
       color: #05061b !important;
       > p {
         color: #0f152e;
-        font-size: 0.9rem;
+        font-size: 0.9em;
       }
       > h3 {
-        font-size: 1.3rem;
+        font-size: 1.3em;
         color: #05061b;
         box-shadow:
           0 0.1vw 0.3vw -0.2vw rgba(0, 0, 0, 0.2),
@@ -169,22 +169,22 @@
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    font-size: 0.7rem;
+    font-size: 0.7em;
 
     /* position: absolute; */
     > p {
       color: var(--secondary-color);
       width: 4%;
       text-wrap: nowrap;
-      font-size: 0.9rem;
+      font-size: 0.9em;
 
       color: #8e4900;
     }
     > p:nth-child(2) {
       background-color: #f4ede5;
-      border-radius: 2rem;
-      padding: 0.4rem;
-      font-size: 0.8rem;
+      border-radius: 2em;
+      padding: 0.4em;
+      font-size: 0.8em;
       display: flex;
       width: fit-content;
       justify-content: center;
@@ -192,7 +192,7 @@
     }
   }
   .btn1 {
-    font-size: 0.9rem;
+    font-size: 0.9em;
     height: auto;
     /* padding: 1vw; */
     color: var(--primary-color);
@@ -217,7 +217,7 @@
   .btn2 {
     /* padding: 0.3vw 2vw 0.4vw 1vw; */
     position: relative;
-    font-size: 1rem;
+    font-size: 1em;
     display: flex;
     /* padding: 1vw; */
     height: auto;
@@ -230,7 +230,7 @@
     color: #a6b9e0 !important;
     > p {
       color: white;
-      padding-inline: 1rem;
+      padding-inline: 1em;
     }
     /* background-image: url('./assets/Screens//screen_4.png') no-repeat; */
     background-size: contain;
@@ -239,6 +239,9 @@
 *{
   text-wrap:wrap;
 }
+:host{
+  font-size: 6.8px;
+}
   .container {
     width: 100%;
     /* padding: 0 6vw; */
@@ -246,7 +249,7 @@
     /* background-color: #; */
     justify-content: start;
     align-items: center;
-    gap: 1rem;
+    gap: 1em;
     /* grid-template-columns: repeat(2,1fr); */
     /* grid-area: in ; */
     flex-direction: column;
@@ -270,11 +273,11 @@
     justify-content: space-between;
     align-items: center;
     width: 90%;
-    max-width:100rem;
+    max-width:120em;
     /* width: 100vw; */
     height: auto !important;
-    gap: 1rem;
-    padding: 3rem 2rem;
+    gap: 1em;
+    padding: 3em 2em;
 
     margin-top: 1vw;
     background-color: #ffffff;
@@ -287,7 +290,7 @@
       flex-direction: column;
       align-items: start;
       justify-content: center;
-      gap: 1rem;
+      gap: 1em;
       /* width: 50vw !important; */
       /* height: 40vw; */
       > ul {
@@ -303,27 +306,27 @@
         /* padding: 0.3vw 1.3vw; */
 
         /* width: 67vw; */
-        gap: 1rem;
+        gap: 1em;
         > .con {
           display: flex;
           justify-content: start;
           align-items: center;
-          gap: 1rem;
+          gap: 1em;
           /* width: 20vw; */
           /* height: 10vw; */
           > li {
             width: 12%;
             height: auto;
             background-color: #334665;
-            border-radius: 1rem;
-            font-size: 0.7rem;
+            border-radius: 1em;
+            font-size: 0.7em;
             color: #d1b8ab;
             display: flex;
             justify-content: center;
             align-items: center;
             /* padding: 0.3vw 1.3vw; */
-            padding: 0.8rem 1rem;
-            font-size: .91rem;
+            padding: 0.8em 1em;
+            font-size: .91em;
           }
           > li:nth-child(1) {
             background-color: #ffede1;
@@ -360,7 +363,7 @@
           justify-content: start;
           align-items: center;
           > h6 {
-            font-size: 1.2rem;
+            font-size: 1.2em;
             color: #8e4305;
             margin: 0 !important;
             /* padding: 0vw 1.3vw; */
@@ -374,11 +377,11 @@
           }
         }
         > .Chapter {
-          font-size: 2rem !important;
+          font-size: 2em !important;
           font-weight: 600;
           /* font-size: .3vw; */
           border: 10% solid #10b981;
-          font-size: 2.4rem !important;
+          font-size: 2.4em !important;
           font-weight: 600;
           /* color: white; */
           /* padding: 0.3vw 1.3vw; */
@@ -390,13 +393,13 @@
       /* align-self: end; */
       display: flex;
       width: auto;
-      padding-left:1rem;
-      font-size: 1.3rem;
+      padding-left:1em;
+      font-size: 1.3em;
       height: auto !important;
       flex-wrap: wrap !important;
-      border-radius: 2.3rem;
-      /* margin-right: 7rem; */
-      gap: 1rem;
+      border-radius: 2.3em;
+      /* margin-right: 7em; */
+      gap: 1em;
       background-color: #f2f4f6;
       justify-content: center;
       align-items: center;
@@ -405,14 +408,14 @@
         width: auto;
         /* height: 1vw; */
         /* padding: 0.1vw 2vw; */
-        padding: 0.8rem 2rem;
+        padding: 0.8em 2em;
         box-shadow:
           0 0.02vw 0vw 0vw rgb(5, 6, 27, 0.14),
           /* 0 0.08vw .8vw 0vw rgb(5, 6, 27,.14), */ 0 0.02vw 0vw 0 rgb(5, 6, 27, 0.2);
 
         /* border-radius: 2vw; */
 
-        border-radius: 1rem;
+        border-radius: 1em;
         text-wrap: wrap;
         transition: all 0.3s cubic-bezier(1, 0, 0, 1);
         display: flex;
@@ -429,16 +432,16 @@
         0 0.1vw 0.1vw 0.1vw rgba(0, 0, 0, 0.14),
         0 0.3vw 0.1vw 0 rgba(0, 0, 0, 0.2); */
         height: auto;
-        gap: 1.3rem;
-        font-size: 0.9rem;
+        gap: 1.3em;
+        font-size: 0.9em;
         color: #05061b !important;
         > .precen {
           /* width: 10vw; */
           /* height: 10vw; */
           border-radius: 50%;
           /* padding: 1vw 1vw; */
-          font-size: 0.1rem;
-          border: 0.15rem solid #10b981 !important;
+          font-size: 0.39em;
+          border: 0.15em solid #10b981 !important;
           transition: all 1s;
           background-color: #fff;
           transition:
@@ -449,14 +452,14 @@
           flex-direction: column;
           justify-content: center;
           height: auto;
-          padding: 1.1rem .8rem;
+          padding: 3.1em 2em;
           align-content: center;
           > h1 {
             /* width: 8vw; */
             padding: 0;
             margin: 0;
             text-align: center;
-            font-size: 1.2rem;
+            font-size: 1.2em;
             margin: 0;
             /* height: 8vw; */
             /* background-color: #05061b; */
@@ -465,7 +468,7 @@
           > p {
             /* width: 8vw; */
             /* height: 8vw; */
-            font-size: 0.8rem;
+            font-size: 0.8em;
             margin: 0;
             padding: 0;
             color: #05061b;
@@ -478,15 +481,15 @@
           flex-direction: column;
           justify-content: center;
           align-items: center;
-          gap: 0.2rem;
+          gap: 0.2em;
           > h1 {
             /* height: 1vw; */
-            font-size: 1.3rem;
+            font-size: 1.3em;
             margin: 0;
           }
           > p {
             margin: 0;
-            font-size: 1rem;
+            font-size: 1em;
           }
         }
       }
@@ -560,31 +563,31 @@
     flex-direction: column;
     height: auto;
     width: 90%;
-    margin: 2rem 0;
+    margin: 2em 0;
     background-color: #f7f9fb;
     /* padding: 1vw; */
 
     > .btns {
       width: 90%;
-      gap: 2rem;
+      gap: 2em;
       display: flex;
       justify-content: center;
       align-items: center;
-      border-radius: 2rem;
+      border-radius: 2em;
       > .btn {
         box-shadow: 0 0.08vw 0.1vw 0vw rgba(0, 0, 0, 0.1);
         /* 0 0.03vw 0.9vw 0vw rgba(0, 0, 0, 0.14), */
         /* 0 0.03vw 0.03vw 0vw rgba(0, 0, 0, 0.2); */
         width: auto !important;
         height: auto;
-        min-width:13rem;
-        border-radius: 1.3rem;
-        padding: 1rem 2.5rem;
+        min-width:13em;
+        border-radius: 1.3em;
+        padding: 1em 2.5em;
         background-color: #ffffff;
         .content {
           display: flex;
           width: 99% !important;
-          gap: 2.3rem;
+          gap: 2.3em;
 
           justify-content: space-between;
           align-items: start;
@@ -593,25 +596,25 @@
             width: 100%;
             justify-content: space-between;
             align-items: baseline;
-            gap: 2rem;
+            gap: 2em;
             height: auto;
             > .number {
               width:50%;
               height:auto;
               > p {
-                width: 2.7rem;
-                height: 2.7rem;
+                width: 2.7em;
+                height: 2.7em;
                 box-shadow: none;
-                border-radius: 0.3rem;
+                border-radius: 0.3em;
                 font-weight: 700;
                 /* background-image: url('../../../'); */
               }
             }
             > p {
-              padding: 0.4rem .7rem;
+              padding: 0.4em .7em;
               color: #fff4ed;
               width: fit-content;
-              font-size: 0.8rem;
+              font-size: 0.8em;
 height: auto;
               font-weight: 500;
             }
@@ -640,9 +643,9 @@ height: auto;
           /* height: 10vw; */
           > .content {
             display: flex;
-            gap: 0.9rem;
+            gap: 0.9em;
             > h1 {
-              font-size: 1.85rem !important;
+              font-size: 1.85em !important;
               color: #0f2143;
               margin: 0;
               font-weight: 3000;
@@ -651,7 +654,7 @@ height: auto;
               }
             }
             > p {
-              font-size: 0.8rem;
+              font-size: 0.8em;
               margin: 0;
               font-weight: 400;
               color: #0f2143;

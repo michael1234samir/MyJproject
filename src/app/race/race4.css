@@ -6,30 +6,30 @@
   /* grid-template-columns: 4vw 4vw 4vw 4vw; */
   /* height: 20vw; */
   box-shadow:
-    0 0.03rem 0vw 0vw rgb(5, 6, 27, 0.14),
+    0 0.03em 0vw 0vw rgb(5, 6, 27, 0.14),
     /* 0 0.08vw .8vw 0vw rgb(5, 6, 27,.14), */ 0 0.08vw 0vw 0 rgb(5, 6, 27, 0.2);
-max-width:100rem;
+max-width:100em;
   /* align-self: center; */
-  border-top: 0.3rem solid #8e4305;
-  border-radius: 1rem;
-  margin: 1rem;
+  border-top: 0.3em solid #8e4305;
+  border-radius: 1em;
+  margin: 1em;
   background-color: #fff;
   box-shadow: 0 .1vw .3vw -.2vw #0f2547;
 
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
-  width: 60%;
-  padding: 2rem 10rem 4rem 10rem;
-  gap: 1rem;
+  width: 80%;
+  padding: 2em 4em 4em 3em;
+  gap: 1em;
   /* padding: 3vw; */
   > .precen {
     /* width: 10vw; */
     /* height: 10vw; */
     border-radius: 50%;
-    padding: 1.6rem 1.3rem;
-    font-size: 0.7rem;
-    border: 0.6rem solid #10b981;
+    padding: 1.6em 1.3em;
+    font-size: 0.7em;
+    border: 0.6em solid #10b981;
     transition: all 1s;
     background-color: #fff;
     transition:
@@ -44,7 +44,7 @@ max-width:100rem;
       /* width: 8vw; */
       padding: 0;
       margin: 0;
-      font-size: 1rem;
+      font-size: 1em;
       /* height: 8vw; */
       /* background-color: #05061b; */
       color: #05061b;
@@ -52,7 +52,7 @@ max-width:100rem;
     > p {
       /* width: 8vw; */
       /* height: 8vw; */
-      font-size: .7rem;
+      font-size: .7em;
       margin: 0;
       padding: 0;
       color: #05061b;
@@ -60,23 +60,23 @@ max-width:100rem;
   }
   > .rect {
     background-color: #fff1e7;
-    border-radius: 1rem;
-    font-size: .7rem;
+    border-radius: 1em;
+    font-size: .7em;
     color: #8e4305;
     width: fit-content;
-    height: 2rem;
+    height: 2em;
 
     display: flex;
     justify-content: center;
     align-items: center;
     text-wrap: nowrap;
-    padding: 0rem 1rem;
+    padding: 0em 1em;
   }
   > .content {
     width: 100% !important;
     /* height: 10vw; */
-    gap: 0.8rem;
-    padding: 1rem;
+    gap: 0.8em;
+    padding: 1em;
     display: flex;
     height: fit-content;
     flex-direction: column;
@@ -84,7 +84,7 @@ max-width:100rem;
     align-items: center;
     > h3 {
       text-wrap: wrap;
-      font-size: 2.9rem;
+      font-size: 2.9em;
       width:100%;
 text-align: center;
       /* height: 10vw; */
@@ -98,7 +98,7 @@ text-align: center;
       /* width: 40vw !important; */
       text-wrap: wrap;
       color: rgb(5, 6, 27, 0.8);
-      font-size: 1.3rem !important;
+      font-size: 1.3em !important;
     }
   }
 
@@ -113,9 +113,9 @@ text-align: center;
     margin: 0 !important;
     > .btn {
       background-color: #f2f4f6 !important;
-      width: 49% !important;
-      height: 7.5rem;
-      padding: 0vw 6rem;
+      width: 27% !important;
+      height: auto;
+      padding: 2vw 2em !important;
       display: flex;
       justify-content: center !important;
       align-items: center !important;
@@ -133,14 +133,14 @@ text-align: center;
         align-items: center;
         text-wrap: nowrap;
         margin: 0;
-        font-size: 1.5rem;
+        font-size: 3.4em;
         /* font-size: 2vw; */
         color: #10b981;
       }
       > p {
         margin: 0;
         /* width: 3vw; */
-        font-size: 1.1rem;
+        font-size: 2em;
         /* color:  rgb(5, 6, 27,.2); */
       }
     }
@@ -164,16 +164,16 @@ text-align: center;
     justify-content: space-between;
     align-items: center;
     /* padding: 0.4vw 0.8vw; */
-    gap: 1rem;
+    gap: 1em;
     margin: 0 !important;
     > .btns {
       background-color: transparent !important;
       /* width: 30vw !important; */
       /* height: 10vw; */
       /* padding: 0.1vw 2vw; */
-      padding: 1rem;
+      padding: 1em;
 
-      border-radius: 1rem;
+      border-radius: 1em;
       text-wrap: nowrap;
       transition: all 0.3s cubic-bezier(1, 0, 0, 1);
       display: flex;
@@ -181,7 +181,7 @@ text-align: center;
       justify-self: center;
       justify-content: center;
       align-items: center;
-      font-size: .8rem;
+      font-size: .8em;
       color: #05061b !important;
       width: 50% !important;
       > .btn {
@@ -191,10 +191,10 @@ text-align: center;
         /* gap: 0.3vw; */
         align-items: center;
         /* width: 20vw; */
-        padding: 1rem;
-        height: 2.4rem;
+        padding: 1em;
+        height: 2.4em;
         border-radius: 1vw;
-        font-size: 1rem;
+        font-size: 1em;
       }
       > .btn1 {
         width: 16%;
@@ -223,7 +223,7 @@ text-align: center;
     }
 
     > p {
-      font-size: .9rem;
+      font-size: .9em;
       margin: 0;
       color: rgb(5, 6, 27, 0.8);
     }
@@ -252,7 +252,7 @@ text-align: center;
 display: flex;
 justify-content: start !important;
 align-items: start;
-    margin-top: .7rem !important;
+    margin-top: .7em !important;
     
     /* width: 100% !important; */
   }
@@ -281,37 +281,41 @@ width: 100%;
         /* 0 0.08vw .8vw 0vw rgb(5, 6, 27,.14), */
         0 0.02vw 0vw 0 rgb(5, 6, 27,.2);
     
-        border-radius: 2vw;
-   
-        max-width: 120rem;
+        border-radius: 2em;
+   margin-top:1em !important;
+        max-width: 104em;
   background-color: #ffffff;
   color: #05061b;
   display: flex;
+  box-sizing: border-box;
   flex-direction: column;
   /* grid-template-columns: 50vw 30vw; */
   /* flex-direction:column; */
   justify-content: center;
-  box-shadow: 0 0rem .3rem .001rem #0f2547 ,0 0vw .1rem -.3rem #0f2547;
-  padding:3rem 0rem 3rem 2rem !important;
+  box-shadow: 0 0em .3em .001em #0f2547 ,0 0vw .1em -.3em #0f2547;
+  padding:1em 0em 3em 2em !important;
 
   align-items: center;
-  width: 92% !important;
+  /* min-width: 60% !important; */
+  width: 89% !important;
   /* width: 100vw; */
   /* height: 20vw; */
-  gap: 1rem !important;
-  margin-top: .6rem;
-  margin-bottom: .8rem !important;
-  margin-right: .3rem;
+  gap: 1em !important;
+  margin-top: .6em;
+  margin-bottom: .8em !important;
+  margin-right: .3em;
   background-color: #ffffff;
   /* margin-bottom: 10vw; */
   /* padding-right: 1vw; */
   /* padding: 1vw; */
+  /* max-width: 100% !important; */
   >.row{
     display: flex;
     justify-content: start;
-    gap: 1rem !important;
+    gap: 1em !important;
     align-items: center;
     width: 90%;
+
     /* flex-direction: column; */
     /* flex-wrap: wrap; */
     > .rightContain {
@@ -336,19 +340,19 @@ width: 100%;
       /* padding: 0.3vw 1.3vw; */
 
       /* width: 67vw; */
-      gap: .9rem;
+      gap: .9em;
       > .con {
         display: flex;
         justify-content: start;
         align-items: center;
-        gap: 1rem;
+        gap: 1em;
         /* width: 20vw; */
         /* height: 10vw; */
         > li {
           /* height: 2vw; */
           background-color: #334665;
-          border-radius: 1rem;
-          font-size: 3.1rem;
+          border-radius: 1em;
+          font-size: 3.1em;
           color: #d1b8ab;
           display: flex;
           justify-content: center;
@@ -356,8 +360,8 @@ width: 100%;
           width: fit-content;
           width: fit-content;
           /* padding: 0.3vw 1.3vw; */
-          padding: 0.4rem 1.5rem;
-          font-size: 1.3rem;
+          padding: 0.4em 1.5em;
+          font-size: 1.3em;
         }
         > li:nth-child(1) {
           background-color: #ffdcc3;
@@ -394,7 +398,7 @@ width: 100%;
         /* justify-content: space-around; */
         /* align-items: center; */
         > h6 {
-          font-size: 1.7rem;
+          font-size: 1.7em;
           color: rgb(5, 6, 27,.4)
 ;          margin: 0 !important;
           /* padding: 0vw 1.3vw; */
@@ -406,7 +410,7 @@ width: 100%;
       }
       > .Chapter {
         text-wrap: wrap;
-        font-size: 2.9rem !important;
+        font-size: 2.9em !important;
         font-weight: 900;
         /* color: white; */
         /* padding: 0.3vw 1.3vw; */
@@ -417,18 +421,18 @@ width: 100%;
     /* justify-self: end; */
     /* align-self: end; */
     display: flex;
-    box-shadow: 0 .01rem .03rem -.01rem #0f2547;
+    box-shadow: 0 .01em .03em -.01em #0f2547;
 /* justify-self: flex-start; */
     width: fit-content;
-    font-size: 1rem;
+    font-size: 1em;
     /* height:7.8vw; */
     border-radius:20% ;
 
-    /* padding-right: .1rem; */
-    /* margin-right: 2rem !important; */
-    padding: 1rem;
-    padding-inline: 1rem !important;
-    gap: 1rem;
+    /* padding-right: .1em; */
+    /* margin-right: 2em !important; */
+    padding: 1em;
+    padding-inline: 1em !important;
+    gap: 1em;
     width: fit-content !important;
     margin: 0;
     background-color: #f2f4f6;
@@ -436,10 +440,10 @@ width: 100%;
     align-items: center;
     > .btn {
       background-color: #ffffff !important;
-      /* width: 3.3rem; */
+      /* width: 3.3em; */
       /* height: 1vw; */
       /* padding: 0.1vw 2vw; */
-      padding: 1rem 2.4rem !important;
+      padding: 1em 2.4em !important;
       box-shadow:
         0 0.02vw 0vw 0vw rgb(5, 6, 27,.14),
         /* 0 0.08vw .8vw 0vw rgb(5, 6, 27,.14), */
@@ -447,7 +451,7 @@ width: 100%;
         
         /* border-radius: 2vw; */
  
-      border-radius: .1rem;
+      border-radius: .1em;
       text-wrap: nowrap;
       transition: all 0.3s cubic-bezier(1, 0, 0, 1);
       display: flex;
@@ -462,20 +466,20 @@ width: 100%;
         0 0.1vw 0.1vw 0.1vw rgba(0, 0, 0, 0.14),
         0 0.3vw 0.1vw 0 rgba(0, 0, 0, 0.2); */
       /* height: 4vw; */
-      gap: .2rem;
-      font-size: 1.9rem;
+      gap: .2em;
+      font-size: 1.9em;
       color: #05061b !important;
       > p {
         color: #0f152e;
-        font-size: 1.3rem;
+        font-size: .9em;
         margin: 0;
       }
-      > h1 {
-        font-size: 1.8rem;
+      >h1 {
+        font-size: 1.1em;
         margin: 0;
         width: fit-content;
         >span{
-          font-size: 1.5rem;
+          font-size: 1em;
           margin: 0;
         width: fit-content;
           color: #9e5e35 !important;
@@ -498,8 +502,8 @@ width: 100%;
       background-size: cover;
       content: '';
       background-position: center;
-      width: 2rem;
-      height: 2rem;
+      width: 2em;
+      height: 2em;
     }
    > .btn2 {
      /* padding: 0.3vw 2vw 0.4vw 1vw; */

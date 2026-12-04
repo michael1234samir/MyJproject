@@ -7,7 +7,7 @@
       /* 0 0.08vw .8vw 0vw rgb(5, 6, 27,.14), */ 0 0.08vw 0vw 0 rgb(5, 6, 27, 0.2);
 
     /* align-self: center; */
-    border-top: 0.4rem solid #8e4305;
+    border-top: 0.4em solid #8e4305;
     border-radius: 1vw;
     margin: 1vw;
   box-shadow: 0 .1vw .3vw .1vw rgba(0,0,0,.001);
@@ -391,4 +391,7 @@
         background-color: #f3f6ff;
       }
     }
+  }
+ :host{
+    font-size: 7px ;
   }

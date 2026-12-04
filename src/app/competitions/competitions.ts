@@ -798,7 +798,7 @@ export class Competitions implements OnInit {
   // @HostListener('document:click', ['$event'])
   click(number: number) {
     if (number == 1) {
-      this.router.navigate(['race']);
+      this.router.navigate(['managecomps']);
     }
     // const target = event.target as HTMLElement;
     // if (target.closest('.btn')) {

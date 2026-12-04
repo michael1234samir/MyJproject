@@ -5,8 +5,8 @@ html{
   /* margin: 0; */
     /* max-width: 100vw; */
     direction: rtl;
-    
-    font-size: 1px;
+    background-color: #f7f9fb !important;
+    font-size: 9px;
   }
   *{
   }
@@ -15,7 +15,7 @@ html{
     direction: rtl;
 margin: 0;
     /* margin: 2vw; */
-  background-color:#ffffff;
+  background-color:#f7f9fb;
 
     /* padding: 2vw; */
     display: flex;

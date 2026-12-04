@@ -37,6 +37,7 @@ export class Race implements OnInit, AfterViewInit {
   /**
    *
    */
+
   ordered_Makdhdooms = signal<UserComp[]>([]);
   questions = signal<CompQuestion[]>([]);
   level1 = signal<string | null>('المرحلة الأولى: اقرأ وافهم');
@@ -85,6 +86,10 @@ export class Race implements OnInit, AfterViewInit {
         sec2 = 59;
       }
       this.minutes2.nativeElement.textContent = min2.toString().padStart(2, '0');
+      if (sec2 == 0 && min2 == 0) {
+        console.log('submited');
+        this.submit(1);
+      }
     }, 1000);
   }
   bgchoice = '';
@@ -191,7 +196,7 @@ export class Race implements OnInit, AfterViewInit {
   responsecount = signal<number>(0);
   ordered = signal<Makhdoom[]>([]);
   answers: AnswerDto[] = [];
-  submit() {
+  submit(number: number = 0) {
     console.log(this.selectedChoices);
     this.answers = Object.entries(this.selectedChoices).map(([questionindex, answerindex]) => ({
       Question_Index: Number(questionindex),
@@ -200,7 +205,7 @@ export class Race implements OnInit, AfterViewInit {
     console.log(this.num());
     this.loading.set(false);
 
-    if (this.num() == this.questions().length) {
+    if (number || this.num() == this.questions().length) {
       this.myservice.getallusers().subscribe({
         next: (response) => {
           this.responsecount.set(response.length);

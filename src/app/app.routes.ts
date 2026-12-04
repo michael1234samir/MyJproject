@@ -1,5 +1,5 @@
 import { Race } from './race/race';
-import { Routes } from '@angular/router';
+import { Routes, CanActivate } from '@angular/router';
 import { RollOfHonor } from './roll-of-honor/roll-of-honor';
 import { Main } from './main/main';
 import { Competitions } from './competitions/competitions';
@@ -8,6 +8,8 @@ import { authGuard } from './auth-guard';
 import { Comps } from './comps/comps';
 import { PublicComps } from './public-comps/public-comps';
 import { Saint } from './saint/saint';
+import { Component } from '@angular/core';
+import { Managecomps } from './managecomps/managecomps';
 export const routes: Routes = [
   { path: '', redirectTo: 'login', pathMatch: 'full' },
   { path: 'login', component: CompLogin },
@@ -18,5 +20,6 @@ export const routes: Routes = [
   { path: 'comps', component: Comps, canActivate: [authGuard] },
   { path: 'publicomps', component: PublicComps, canActivate: [authGuard] },
   { path: 'saint', component: Saint, canActivate: [authGuard] },
+  { path: 'managecomps', component: Managecomps, canActivate: [authGuard] },
   { path: '**', redirectTo: 'login' },
 ];
