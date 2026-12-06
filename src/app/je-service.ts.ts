@@ -1,4 +1,3 @@
-import { competition } from './../IData';
 import { HttpClient, HttpParams } from '@angular/common/http';
 import { inject, Injectable, Service } from '@angular/core';
 import { jwtDecode, JwtPayload } from 'jwt-decode';

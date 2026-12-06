@@ -341,6 +341,7 @@ background-color: transparent !important;
   /* grid-template-columns: repeat(2,1fr); */
   /* grid-area: in ; */
   flex-direction: column;
+  
   background-color: #f7f9fb;
 }
 

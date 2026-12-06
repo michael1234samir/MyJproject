@@ -297,7 +297,7 @@ width: 100%;
 
   align-items: center;
   /* min-width: 60% !important; */
-  width: 89% !important;
+  width: 100% !important;
   /* width: 100vw; */
   /* height: 20vw; */
   gap: 1em !important;
@@ -308,7 +308,7 @@ width: 100%;
   /* margin-bottom: 10vw; */
   /* padding-right: 1vw; */
   /* padding: 1vw; */
-  /* max-width: 100% !important; */
+  /* max-width: 60em !important; */
   >.row{
     display: flex;
     justify-content: start;
