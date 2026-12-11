@@ -283,7 +283,7 @@ width: 100%;
     
         border-radius: 2em;
    margin-top:1em !important;
-        max-width: 104em;
+        /* max-width: 104em; */
   background-color: #ffffff;
   color: #05061b;
   display: flex;
@@ -297,7 +297,7 @@ width: 100%;
 
   align-items: center;
   /* min-width: 60% !important; */
-  width: 100% !important;
+  width: 93% !important;
   /* width: 100vw; */
   /* height: 20vw; */
   gap: 1em !important;

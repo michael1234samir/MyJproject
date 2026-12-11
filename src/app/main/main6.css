@@ -8,6 +8,14 @@
   *{
     /* animation: anim .3s both alternate; */
   }
+  @media (max-width:1000px) {
+    .contain1{
+      flex-wrap: nowrap !important;
+    }
+    .columns{
+flex-direction: column !important;
+    }
+  }
    @keyframes anim{
     from{
       opacity: 0;
@@ -71,6 +79,7 @@
     /* padding: 0.3vw 1.3vw; */
     padding: 0.3vw 1.3vw;
   }
+
   .btns {
     /* justify-self: end; */
     /* align-self: end; */
@@ -86,7 +95,7 @@
     align-items: end;
     > .btn {
       background-color: #ffffff !important;
-      width: 6%;
+      width: 10%;
       /* box-shadow:
         0 0.1vw 0.3vw -0.2vw rgba(0, 0, 0, 0.2),
         0 0.1vw 0.1vw 0.1vw rgba(0, 0, 0, 0.14),
@@ -273,7 +282,7 @@
     justify-content: space-between;
     align-items: center;
     width: 90%;
-    max-width:120em;
+    /* max-width:120em; */
     /* width: 100vw; */
     height: auto !important;
     gap: 1em;
@@ -578,7 +587,7 @@
         box-shadow: 0 0.08vw 0.1vw 0vw rgba(0, 0, 0, 0.1);
         /* 0 0.03vw 0.9vw 0vw rgba(0, 0, 0, 0.14), */
         /* 0 0.03vw 0.03vw 0vw rgba(0, 0, 0, 0.2); */
-        width: auto !important;
+        width: 10% !important;
         height: auto;
         min-width:13em;
         border-radius: 1.3em;

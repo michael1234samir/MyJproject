@@ -345,6 +345,7 @@ transform: translateX(-.1vw);
   }
     }
   }
+
   .footer {
   display: grid;
   grid-template-columns: 20vw 10vw 30vw;

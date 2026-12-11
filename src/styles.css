@@ -46,6 +46,7 @@ padding-top: 1vw;
     filter: brightness(1.2);
     box-shadow: 0 0 1vw #ffffff;
   }
+
   @keyframes fade-out{
     from{
       opacity: 1;

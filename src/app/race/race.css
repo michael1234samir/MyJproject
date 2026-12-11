@@ -17,6 +17,7 @@
 }
 .btn{
 }
+
 .highlight,.highlight1,.highlight2{
   transition: all 1s ease;
   /* opacity: .3 !important; */
@@ -326,7 +327,7 @@ background-color: transparent !important;
 .container {
   /* width: 100%; */
   max-width: 95% !important;
-  min-width: 0 !important;
+  /* min-width: 0 !important; */
   /* padding: 0 6vw; */
   display: flex;
   /* background-color: #; */
@@ -341,7 +342,8 @@ background-color: transparent !important;
   /* grid-template-columns: repeat(2,1fr); */
   /* grid-area: in ; */
   flex-direction: column;
-  
+  /* min-width: 10%; */
+  max-width: 140rem !important;
   background-color: #f7f9fb;
 }
 
